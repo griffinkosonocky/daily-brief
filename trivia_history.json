@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-09-25",
-    "sport": "Sports",
-    "question": "Which two teams played in Super Bowl XLII?",
-    "answer": "The New York Giants & The New England Patriots"
-  },
-  {
     "date": "2026-07-17",
     "sport": "Sports",
     "question": "Which country won the 2018 FIFA World Cup hosted in Russia?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Who has played the most tournaments on the Brazilian national soccer team?",
     "answer": "Cafu"
+  },
+  {
+    "date": "2026-11-28",
+    "sport": "Sports",
+    "question": "Which basketball team has attended the most NBA grand finals?",
+    "answer": "Los Angeles Lakers"
   }
 ]
