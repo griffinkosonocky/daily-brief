@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:18:44+00:00",
+  "updated_at": "2026-11-28T18:52:09+00:00",
   "headlines": [
     {
       "source": "BBC",
@@ -15,6 +15,11 @@
       "source": "NPR",
       "text": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
       "published_at": "2026-11-28T17:32:26+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+      "published_at": "2026-11-28T17:21:13+00:00"
     },
     {
       "source": "Reuters",
@@ -42,6 +47,11 @@
       "published_at": "2026-11-28T16:46:13+00:00"
     },
     {
+      "source": "Reuters",
+      "text": "Bezzecchi wins sprint, Marquez penalised after fire",
+      "published_at": "2026-11-28T16:32:57+00:00"
+    },
+    {
       "source": "BBC",
       "text": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "published_at": "2026-11-28T16:18:58+00:00"
@@ -53,6 +63,11 @@
     },
     {
       "source": "Reuters",
+      "text": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court",
+      "published_at": "2026-11-28T15:12:34+00:00"
+    },
+    {
+      "source": "Reuters",
       "text": "Rybakina turns focus to Roland Garros after landmark season",
       "published_at": "2026-11-28T15:02:09+00:00"
     },
@@ -60,21 +75,6 @@
       "source": "NPR",
       "text": "COP31 climate talks fail to reach an agreement on fossil fuel language",
       "published_at": "2026-11-28T14:28:45+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Afghanistan school blast kills 7 students, injures up to 99",
-      "published_at": "2026-11-28T14:25:38+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "published_at": "2026-11-28T14:10:01+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-      "published_at": "2026-11-28T13:24:07+00:00"
     }
   ]
 }
