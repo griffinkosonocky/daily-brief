@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-29T17:42:56+00:00",
+  "updated_at": "2026-11-29T18:47:41+00:00",
   "headlines": [
+    {
+      "source": "NPR",
+      "text": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "published_at": "2026-11-29T18:18:29+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Antonelli wins in Qatar as debris dashes Russell's hopes",
+      "published_at": "2026-11-29T17:42:09+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "published_at": "2026-11-29T17:36:28+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+      "published_at": "2026-11-29T17:26:59+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election",
+      "published_at": "2026-11-29T17:13:43+00:00"
+    },
     {
       "source": "NPR",
       "text": "College Board says hackers likely used AI to access student accounts",
@@ -18,11 +43,6 @@
     },
     {
       "source": "Reuters",
-      "text": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line",
-      "published_at": "2026-11-29T15:37:43+00:00"
-    },
-    {
-      "source": "Reuters",
       "text": "Bayern keeper Neuer expects to retire at end of the season",
       "published_at": "2026-11-29T15:36:19+00:00"
     },
@@ -35,6 +55,11 @@
       "source": "BBC",
       "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "published_at": "2026-11-29T14:47:03+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Iran presses for border security as Iraqi security official visits Tehran",
+      "published_at": "2026-11-29T14:35:44+00:00"
     },
     {
       "source": "BBC",
@@ -50,31 +75,6 @@
       "source": "NPR",
       "text": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
       "published_at": "2026-11-29T13:31:15+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high",
-      "published_at": "2026-11-29T13:11:43+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says",
-      "published_at": "2026-11-29T12:01:44+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-      "published_at": "2026-11-29T12:00:00+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-      "published_at": "2026-11-29T11:46:08+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "published_at": "2026-11-29T11:29:44+00:00"
     }
   ]
 }
