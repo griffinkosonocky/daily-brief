@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-17",
-    "sport": "Sports",
-    "question": "Which country won the 2018 FIFA World Cup hosted in Russia?",
-    "answer": "France"
-  },
-  {
     "date": "2026-11-29",
     "sport": "Sports",
     "question": "What year was hockey legend Wayne Gretzky born?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Which basketball team has attended the most NBA grand finals?",
     "answer": "Los Angeles Lakers"
+  },
+  {
+    "date": "2026-11-30",
+    "sport": "Sports",
+    "question": "Who won the UEFA Champions League in 2016?",
+    "answer": "Real Madrid C.F."
   }
 ]
