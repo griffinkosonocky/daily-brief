@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "sport": "Sports",
-    "question": "What year was hockey legend Wayne Gretzky born?",
-    "answer": "1961"
-  },
-  {
     "date": "2026-07-19",
     "sport": "Sports",
     "question": "Who won the 2017 Formula One World Drivers' Championship?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Who won the UEFA Champions League in 2016?",
     "answer": "Real Madrid C.F."
+  },
+  {
+    "date": "2026-12-03",
+    "sport": "Sports",
+    "question": "What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?",
+    "answer": "7 - 1"
   }
 ]
