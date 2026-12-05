@@ -1,10 +1,35 @@
 {
-  "updated_at": "2026-12-05T17:06:20+00:00",
+  "updated_at": "2026-12-05T18:51:01+00:00",
   "headlines": [
     {
+      "source": "NPR",
+      "text": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "published_at": "2026-12-05T18:25:34+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "published_at": "2026-12-05T18:08:07+00:00"
+    },
+    {
       "source": "Reuters",
-      "text": "Mercedes reaches labour deal to secure German sites in cost row",
-      "published_at": "2026-12-05T16:46:12+00:00"
+      "text": "Incumbent Barrow seeks third term as Gambia votes for president",
+      "published_at": "2026-12-05T17:39:12+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Mercedes reaches labour deal, taking German site closures off the table",
+      "published_at": "2026-12-05T17:14:12+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Trump renames California forest after film star John Wayne",
+      "published_at": "2026-12-05T16:59:38+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+      "published_at": "2026-12-05T16:24:28+00:00"
     },
     {
       "source": "BBC",
@@ -12,9 +37,9 @@
       "published_at": "2026-12-05T15:55:50+00:00"
     },
     {
-      "source": "BBC",
-      "text": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "published_at": "2026-12-05T15:39:33+00:00"
+      "source": "Reuters",
+      "text": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
+      "published_at": "2026-12-05T15:46:26+00:00"
     },
     {
       "source": "Reuters",
@@ -27,19 +52,19 @@
       "published_at": "2026-12-05T15:29:46+00:00"
     },
     {
+      "source": "Reuters",
+      "text": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+      "published_at": "2026-12-05T15:23:42+00:00"
+    },
+    {
       "source": "BBC",
       "text": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
       "published_at": "2026-12-05T15:11:37+00:00"
     },
     {
       "source": "Reuters",
-      "text": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
-      "published_at": "2026-12-05T14:39:46+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-      "published_at": "2026-12-05T14:34:28+00:00"
+      "text": "Elon Musk's father Errol hospitalised in Rome after suspected mini-stroke",
+      "published_at": "2026-12-05T14:43:33+00:00"
     },
     {
       "source": "NPR",
@@ -50,31 +75,6 @@
       "source": "Reuters",
       "text": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
       "published_at": "2026-12-05T14:03:48+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Norris fastest in final practice session of the F1 season",
-      "published_at": "2026-12-05T13:37:00+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-      "published_at": "2026-12-05T13:34:14+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Bitcoin down 13.8% at $41,399",
-      "published_at": "2026-12-05T13:15:15+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-      "published_at": "2026-12-05T12:39:58+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
-      "published_at": "2026-12-05T12:34:09+00:00"
     }
   ]
 }

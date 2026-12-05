@@ -1,5 +1,5 @@
 {
-  "edition": 177,
+  "edition": 178,
   "last_successful": {
     "article": {
       "title": "The Shang Dynasty and the Origins of Chinese Writing",
@@ -108,23 +108,23 @@
     "trivia": {
       "sport": "Sports",
       "difficulty": "medium",
-      "question": "What is the name of the AHL affiliate of the Toronto Maple Leafs?",
-      "answer": "Toronto Marlies",
+      "question": "Why was The Green Monster at Fenway Park was originally built?",
+      "answer": "To prevent viewing games from outside the park.",
       "story": "Pulled from Open Trivia DB's Sports category, with no model-written facts.",
       "options": [
-        "Toronto Rock",
-        "Toronto Wolfpack",
-        "Toronto Argonauts",
-        "Toronto Marlies"
+        "To make getting home runs harder.",
+        "To display advertisements.",
+        "To prevent viewing games from outside the park.",
+        "To provide extra seating."
       ],
       "badge": null,
       "source": "opentdb",
-      "generated_at": "2026-12-04T19:18:02+00:00"
+      "generated_at": "2026-12-05T18:50:58+00:00"
     },
     "sports": {
       "title": "Today's Sports Slate",
-      "date_key": "2026-12-04",
-      "generated_at_ct": "Dec 4, 2026 at 1:18 PM CT",
+      "date_key": "2026-12-05",
+      "generated_at_ct": "Dec 5, 2026 at 12:50 PM CT",
       "sports": [
         {
           "key": "soccer_fifa_world_cup",
@@ -150,107 +150,107 @@
           "full_name": "College Football",
           "games": [
             {
-              "id": "b1917ee07022b77bfd3b3d8be9123f28",
+              "id": "7343d0c535f8836e761813fdfa88c9f1",
               "sport_key": "americanfootball_ncaaf",
               "league": "CFB",
               "league_name": "College Football",
-              "status_key": "upcoming",
-              "status_label": "5:00 PM CT",
-              "commence_time": "2026-12-04T23:00:00Z",
-              "commence_ct": "5:00 PM CT",
-              "sort_time": "2026-12-04T23:00:00+00:00",
-              "home_team": "Liberty Flames",
-              "away_team": "Jacksonville State Gamecocks",
-              "home_score": "",
-              "away_score": "",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:08:10Z",
+              "commence_ct": "11:08 AM CT",
+              "sort_time": "2026-12-05T17:08:10+00:00",
+              "home_team": "Miami Hurricanes",
+              "away_team": "Wake Forest Demon Deacons",
+              "home_score": "24",
+              "away_score": "17",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "Liberty Flames -11.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Miami Hurricanes -5.5",
                 "outcomes": [
                   {
-                    "name": "Jacksonville State Gamecocks",
-                    "point": 11.5,
-                    "point_label": "+11.5",
-                    "price": -108,
-                    "price_label": "-108"
+                    "name": "Miami Hurricanes",
+                    "point": -5.5,
+                    "point_label": "-5.5",
+                    "price": -111,
+                    "price_label": "-111"
                   },
                   {
-                    "name": "Liberty Flames",
-                    "point": -11.5,
-                    "point_label": "-11.5",
+                    "name": "Wake Forest Demon Deacons",
+                    "point": 5.5,
+                    "point_label": "+5.5",
+                    "price": -119,
+                    "price_label": "-119"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "b068208fbe9e48086225135cd7490938",
+              "sport_key": "americanfootball_ncaaf",
+              "league": "CFB",
+              "league_name": "College Football",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:12:00Z",
+              "commence_ct": "11:12 AM CT",
+              "sort_time": "2026-12-05T17:12:00+00:00",
+              "home_team": "Buffalo Bulls",
+              "away_team": "Toledo Rockets",
+              "home_score": "0",
+              "away_score": "7",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Toledo Rockets -10.5",
+                "outcomes": [
+                  {
+                    "name": "Buffalo Bulls",
+                    "point": 10.5,
+                    "point_label": "+10.5",
                     "price": -112,
                     "price_label": "-112"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "948338a4774b4264af4f2c4b4d603099",
-              "sport_key": "americanfootball_ncaaf",
-              "league": "CFB",
-              "league_name": "College Football",
-              "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Georgia Southern Eagles",
-              "away_team": "Louisiana Tech Bulldogs",
-              "home_score": "",
-              "away_score": "",
-              "spread": {
-                "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "Georgia Southern Eagles -3",
-                "outcomes": [
-                  {
-                    "name": "Georgia Southern Eagles",
-                    "point": -3.0,
-                    "point_label": "-3",
-                    "price": -120,
-                    "price_label": "-120"
                   },
                   {
-                    "name": "Louisiana Tech Bulldogs",
-                    "point": 3.0,
-                    "point_label": "+3",
-                    "price": 100,
-                    "price_label": "+100"
+                    "name": "Toledo Rockets",
+                    "point": -10.5,
+                    "point_label": "-10.5",
+                    "price": -119,
+                    "price_label": "-119"
                   }
                 ]
               }
             },
             {
-              "id": "a91ec7ebf1a48ebc073c185bcc4feff5",
+              "id": "10779f897a0eba5e7c3d5805ba179cdf",
               "sport_key": "americanfootball_ncaaf",
               "league": "CFB",
               "league_name": "College Football",
               "status_key": "upcoming",
-              "status_label": "7:00 PM CT",
-              "commence_time": "2026-12-05T01:00:00Z",
-              "commence_ct": "7:00 PM CT",
-              "sort_time": "2026-12-05T01:00:00+00:00",
-              "home_team": "Boise State Broncos",
-              "away_team": "San Diego State Aztecs",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Georgia Bulldogs",
+              "away_team": "Texas Longhorns",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "Boise State Broncos -17.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Georgia Bulldogs -8.5",
                 "outcomes": [
                   {
-                    "name": "Boise State Broncos",
-                    "point": -17.5,
-                    "point_label": "-17.5",
+                    "name": "Georgia Bulldogs",
+                    "point": -8.5,
+                    "point_label": "-8.5",
                     "price": -105,
                     "price_label": "-105"
                   },
                   {
-                    "name": "San Diego State Aztecs",
-                    "point": 17.5,
-                    "point_label": "+17.5",
+                    "name": "Texas Longhorns",
+                    "point": 8.5,
+                    "point_label": "+8.5",
                     "price": -115,
                     "price_label": "-115"
                   }
@@ -258,35 +258,35 @@
               }
             },
             {
-              "id": "f88bd531ffad85e814601239984360c9",
+              "id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
               "sport_key": "americanfootball_ncaaf",
               "league": "CFB",
               "league_name": "College Football",
               "status_key": "upcoming",
               "status_label": "7:00 PM CT",
-              "commence_time": "2026-12-05T01:00:00Z",
+              "commence_time": "2026-12-06T01:00:00Z",
               "commence_ct": "7:00 PM CT",
-              "sort_time": "2026-12-05T01:00:00+00:00",
-              "home_team": "Utah Utes",
-              "away_team": "Texas Tech Red Raiders",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "UTSA Roadrunners",
+              "away_team": "North Texas Mean Green",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "Utah Utes -1.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UTSA Roadrunners -4.5",
                 "outcomes": [
                   {
-                    "name": "Texas Tech Red Raiders",
-                    "point": 1.5,
-                    "point_label": "+1.5",
+                    "name": "North Texas Mean Green",
+                    "point": 4.5,
+                    "point_label": "+4.5",
                     "price": -110,
                     "price_label": "-110"
                   },
                   {
-                    "name": "Utah Utes",
-                    "point": -1.5,
-                    "point_label": "-1.5",
+                    "name": "UTSA Roadrunners",
+                    "point": -4.5,
+                    "point_label": "-4.5",
                     "price": -110,
                     "price_label": "-110"
                   }
@@ -294,37 +294,37 @@
               }
             },
             {
-              "id": "30ee5ae0bc59c273c7af14e8d87d3e05",
+              "id": "95fd102b4a525d900e4ef4991a705bba",
               "sport_key": "americanfootball_ncaaf",
               "league": "CFB",
               "league_name": "College Football",
               "status_key": "upcoming",
-              "status_label": "8:00 PM CT",
-              "commence_time": "2026-12-05T02:00:00Z",
-              "commence_ct": "8:00 PM CT",
-              "sort_time": "2026-12-05T02:00:00+00:00",
-              "home_team": "New Mexico Lobos",
-              "away_team": "North Dakota State Bison",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Indiana Hoosiers",
+              "away_team": "UCLA Bruins",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "New Mexico Lobos -9.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Indiana Hoosiers -14",
                 "outcomes": [
                   {
-                    "name": "New Mexico Lobos",
-                    "point": -9.5,
-                    "point_label": "-9.5",
-                    "price": -115,
-                    "price_label": "-115"
+                    "name": "Indiana Hoosiers",
+                    "point": -14.0,
+                    "point_label": "-14",
+                    "price": -110,
+                    "price_label": "-110"
                   },
                   {
-                    "name": "North Dakota State Bison",
-                    "point": 9.5,
-                    "point_label": "+9.5",
-                    "price": -105,
-                    "price_label": "-105"
+                    "name": "UCLA Bruins",
+                    "point": 14.0,
+                    "point_label": "+14",
+                    "price": -110,
+                    "price_label": "-110"
                   }
                 ]
               }
@@ -340,107 +340,431 @@
           "full_name": "College Basketball",
           "games": [
             {
-              "id": "0d7aff884b5fc337cc9638e570b4fa80",
+              "id": "231f8d1d2062828c689d4b63e7490c9b",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
-              "status_key": "upcoming",
-              "status_label": "5:00 PM CT",
-              "commence_time": "2026-12-04T23:00:00Z",
-              "commence_ct": "5:00 PM CT",
-              "sort_time": "2026-12-04T23:00:00+00:00",
-              "home_team": "Grambling St Tigers",
-              "away_team": "Tennessee St Tigers",
-              "home_score": "",
-              "away_score": "",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:00:00Z",
+              "commence_ct": "11:00 AM CT",
+              "sort_time": "2026-12-05T17:00:00+00:00",
+              "home_team": "Oklahoma Sooners",
+              "away_team": "Arizona St Sun Devils",
+              "home_score": "44",
+              "away_score": "52",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Tennessee St Tigers -7.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Arizona St Sun Devils -5.5",
                 "outcomes": [
                   {
-                    "name": "Grambling St Tigers",
-                    "point": 7.5,
-                    "point_label": "+7.5",
+                    "name": "Arizona St Sun Devils",
+                    "point": -5.5,
+                    "point_label": "-5.5",
+                    "price": 104,
+                    "price_label": "+104"
+                  },
+                  {
+                    "name": "Oklahoma Sooners",
+                    "point": 5.5,
+                    "point_label": "+5.5",
+                    "price": -134,
+                    "price_label": "-134"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "7bec2d3b979f30d49297b18cfb24514a",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:00:00Z",
+              "commence_ct": "11:00 AM CT",
+              "sort_time": "2026-12-05T17:00:00+00:00",
+              "home_team": "Florida St Seminoles",
+              "away_team": "Dayton Flyers",
+              "home_score": "82",
+              "away_score": "64",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Florida St Seminoles -17.5",
+                "outcomes": [
+                  {
+                    "name": "Dayton Flyers",
+                    "point": 17.5,
+                    "point_label": "+17.5",
+                    "price": -120,
+                    "price_label": "-120"
+                  },
+                  {
+                    "name": "Florida St Seminoles",
+                    "point": -17.5,
+                    "point_label": "-17.5",
                     "price": -108,
                     "price_label": "-108"
-                  },
-                  {
-                    "name": "Tennessee St Tigers",
-                    "point": -7.5,
-                    "point_label": "-7.5",
-                    "price": -112,
-                    "price_label": "-112"
                   }
                 ]
               }
             },
             {
-              "id": "479a978794881ed9a166807143997ea7",
+              "id": "a72636545ee57f9eb3fe16f491364d80",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
-              "status_key": "upcoming",
-              "status_label": "5:00 PM CT",
-              "commence_time": "2026-12-04T23:00:00Z",
-              "commence_ct": "5:00 PM CT",
-              "sort_time": "2026-12-04T23:00:00+00:00",
-              "home_team": "Bryant Bulldogs",
-              "away_team": "Brown Bears",
-              "home_score": "",
-              "away_score": "",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:00:00Z",
+              "commence_ct": "11:00 AM CT",
+              "sort_time": "2026-12-05T17:00:00+00:00",
+              "home_team": "Rhode Island Rams",
+              "away_team": "Providence Friars",
+              "home_score": "58",
+              "away_score": "55",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Bryant Bulldogs -2.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Rhode Island Rams -1.5",
                 "outcomes": [
                   {
-                    "name": "Brown Bears",
-                    "point": 2.5,
-                    "point_label": "+2.5",
-                    "price": -115,
-                    "price_label": "-115"
+                    "name": "Providence Friars",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -138,
+                    "price_label": "-138"
                   },
                   {
-                    "name": "Bryant Bulldogs",
+                    "name": "Rhode Island Rams",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 106,
+                    "price_label": "+106"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ce83cc34e42b23a81af2e7baf079ce7b",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:00:00Z",
+              "commence_ct": "11:00 AM CT",
+              "sort_time": "2026-12-05T17:00:00+00:00",
+              "home_team": "Baylor Bears",
+              "away_team": "Memphis Tigers",
+              "home_score": "70",
+              "away_score": "56",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Baylor Bears -14.5",
+                "outcomes": [
+                  {
+                    "name": "Baylor Bears",
+                    "point": -14.5,
+                    "point_label": "-14.5",
+                    "price": -123,
+                    "price_label": "-123"
+                  },
+                  {
+                    "name": "Memphis Tigers",
+                    "point": 14.5,
+                    "point_label": "+14.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "7fa24002bf6357a0409a54840fbf19dd",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:03:32Z",
+              "commence_ct": "11:03 AM CT",
+              "sort_time": "2026-12-05T17:03:32+00:00",
+              "home_team": "St. John's Red Storm",
+              "away_team": "Arizona Wildcats",
+              "home_score": "51",
+              "away_score": "54",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Arizona Wildcats -2.5",
+                "outcomes": [
+                  {
+                    "name": "Arizona Wildcats",
                     "point": -2.5,
                     "point_label": "-2.5",
-                    "price": -105,
-                    "price_label": "-105"
+                    "price": 100,
+                    "price_label": "+100"
+                  },
+                  {
+                    "name": "St. John's Red Storm",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -129,
+                    "price_label": "-129"
                   }
                 ]
               }
             },
             {
-              "id": "717863657a9295fdab358f1a1381eaef",
+              "id": "7761c18707dc6cc4962a54436157af8c",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
-              "status_key": "upcoming",
-              "status_label": "5:00 PM CT",
-              "commence_time": "2026-12-04T23:00:00Z",
-              "commence_ct": "5:00 PM CT",
-              "sort_time": "2026-12-04T23:00:00+00:00",
-              "home_team": "New Haven Chargers",
-              "away_team": "Columbia Lions",
-              "home_score": "",
-              "away_score": "",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:03:40Z",
+              "commence_ct": "11:03 AM CT",
+              "sort_time": "2026-12-05T17:03:40+00:00",
+              "home_team": "Michigan Wolverines",
+              "away_team": "Louisville Cardinals",
+              "home_score": "74",
+              "away_score": "56",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Columbia Lions -8.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Michigan Wolverines -15.5",
                 "outcomes": [
                   {
-                    "name": "Columbia Lions",
-                    "point": -8.5,
-                    "point_label": "-8.5",
+                    "name": "Louisville Cardinals",
+                    "point": 15.5,
+                    "point_label": "+15.5",
+                    "price": -128,
+                    "price_label": "-128"
+                  },
+                  {
+                    "name": "Michigan Wolverines",
+                    "point": -15.5,
+                    "point_label": "-15.5",
+                    "price": -101,
+                    "price_label": "-101"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bc31df773931608bc79e8740bc260d5d",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T17:32:09Z",
+              "commence_ct": "11:32 AM CT",
+              "sort_time": "2026-12-05T17:32:09+00:00",
+              "home_team": "St. Bonaventure Bonnies",
+              "away_team": "Florida Atlantic Owls",
+              "home_score": "51",
+              "away_score": "37",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "St. Bonaventure Bonnies -15.5",
+                "outcomes": [
+                  {
+                    "name": "Florida Atlantic Owls",
+                    "point": 15.5,
+                    "point_label": "+15.5",
+                    "price": -119,
+                    "price_label": "-119"
+                  },
+                  {
+                    "name": "St. Bonaventure Bonnies",
+                    "point": -15.5,
+                    "point_label": "-15.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "7745881dbb22dfc3ee2fbb4f90f0adfd",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:00:00Z",
+              "commence_ct": "12:00 PM CT",
+              "sort_time": "2026-12-05T18:00:00+00:00",
+              "home_team": "Western Carolina Catamounts",
+              "away_team": "The Citadel Bulldogs",
+              "home_score": "38",
+              "away_score": "22",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Western Carolina Catamounts -16.5",
+                "outcomes": [
+                  {
+                    "name": "The Citadel Bulldogs",
+                    "point": 16.5,
+                    "point_label": "+16.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Western Carolina Catamounts",
+                    "point": -16.5,
+                    "point_label": "-16.5",
+                    "price": -120,
+                    "price_label": "-120"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "8f82484f2d1c3a7ddd5e0412b9244b1e",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:00:00Z",
+              "commence_ct": "12:00 PM CT",
+              "sort_time": "2026-12-05T18:00:00+00:00",
+              "home_team": "Maine Black Bears",
+              "away_team": "Stony Brook Seawolves",
+              "home_score": "24",
+              "away_score": "34",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Stony Brook Seawolves -11.5",
+                "outcomes": [
+                  {
+                    "name": "Maine Black Bears",
+                    "point": 11.5,
+                    "point_label": "+11.5",
                     "price": -105,
                     "price_label": "-105"
                   },
                   {
-                    "name": "New Haven Chargers",
-                    "point": 8.5,
-                    "point_label": "+8.5",
+                    "name": "Stony Brook Seawolves",
+                    "point": -11.5,
+                    "point_label": "-11.5",
+                    "price": -125,
+                    "price_label": "-125"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "b2080ebe23e2e1954d8d2abfb49c2c5b",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:00:00Z",
+              "commence_ct": "12:00 PM CT",
+              "sort_time": "2026-12-05T18:00:00+00:00",
+              "home_team": "Kentucky Wildcats",
+              "away_team": "Appalachian St Mountaineers",
+              "home_score": "40",
+              "away_score": "30",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Kentucky Wildcats -16.5",
+                "outcomes": [
+                  {
+                    "name": "Appalachian St Mountaineers",
+                    "point": 16.5,
+                    "point_label": "+16.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Kentucky Wildcats",
+                    "point": -16.5,
+                    "point_label": "-16.5",
+                    "price": -120,
+                    "price_label": "-120"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "e18d658ab1e704950a8169360ba23171",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:00:00Z",
+              "commence_ct": "12:00 PM CT",
+              "sort_time": "2026-12-05T18:00:00+00:00",
+              "home_team": "Gardner-Webb Bulldogs",
+              "away_team": "Queens University Royals",
+              "home_score": "33",
+              "away_score": "36",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Queens University Royals -7.5",
+                "outcomes": [
+                  {
+                    "name": "Gardner-Webb Bulldogs",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -120,
+                    "price_label": "-120"
+                  },
+                  {
+                    "name": "Queens University Royals",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fe8c88ca0257cd8a55ec8187fdf1f79c",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:00:00Z",
+              "commence_ct": "12:00 PM CT",
+              "sort_time": "2026-12-05T18:00:00+00:00",
+              "home_team": "Stonehill Skyhawks",
+              "away_team": "Holy Cross Crusaders",
+              "home_score": "24",
+              "away_score": "25",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Stonehill Skyhawks -3.5",
+                "outcomes": [
+                  {
+                    "name": "Holy Cross Crusaders",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  },
+                  {
+                    "name": "Stonehill Skyhawks",
+                    "point": -3.5,
+                    "point_label": "-3.5",
                     "price": -115,
                     "price_label": "-115"
                   }
@@ -448,35 +772,359 @@
               }
             },
             {
-              "id": "d764ede801e5af1168884ebcd2dab381",
+              "id": "388a0a7286cf44bd8130c68303ad9c64",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:03:02Z",
+              "commence_ct": "12:03 PM CT",
+              "sort_time": "2026-12-05T18:03:02+00:00",
+              "home_team": "Creighton Bluejays",
+              "away_team": "Nebraska Cornhuskers",
+              "home_score": "37",
+              "away_score": "36",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Creighton Bluejays -1.5",
+                "outcomes": [
+                  {
+                    "name": "Creighton Bluejays",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -122,
+                    "price_label": "-122"
+                  },
+                  {
+                    "name": "Nebraska Cornhuskers",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9eb5d6199808c422e7ce1ef400f3a393",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:03:05Z",
+              "commence_ct": "12:03 PM CT",
+              "sort_time": "2026-12-05T18:03:05+00:00",
+              "home_team": "Detroit Mercy Titans",
+              "away_team": "Northern Kentucky Norse",
+              "home_score": "34",
+              "away_score": "28",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Detroit Mercy Titans -1.5",
+                "outcomes": [
+                  {
+                    "name": "Detroit Mercy Titans",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -125,
+                    "price_label": "-125"
+                  },
+                  {
+                    "name": "Northern Kentucky Norse",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "50af733df7c1063a130be70b8eb46a3a",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:03:41Z",
+              "commence_ct": "12:03 PM CT",
+              "sort_time": "2026-12-05T18:03:41+00:00",
+              "home_team": "Ball State Cardinals",
+              "away_team": "Eastern Michigan Eagles",
+              "home_score": "27",
+              "away_score": "21",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Ball State Cardinals -2.5",
+                "outcomes": [
+                  {
+                    "name": "Ball State Cardinals",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -125,
+                    "price_label": "-125"
+                  },
+                  {
+                    "name": "Eastern Michigan Eagles",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "e1b19a0a2a77631c3f113ffa53b107bb",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:04:10Z",
+              "commence_ct": "12:04 PM CT",
+              "sort_time": "2026-12-05T18:04:10+00:00",
+              "home_team": "VMI Keydets",
+              "away_team": "East Tennessee St Buccaneers",
+              "home_score": "31",
+              "away_score": "33",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "East Tennessee St Buccaneers -2.5",
+                "outcomes": [
+                  {
+                    "name": "East Tennessee St Buccaneers",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -120,
+                    "price_label": "-120"
+                  },
+                  {
+                    "name": "VMI Keydets",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "2b26f11ddd1b81783c66f5014d244e08",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-05T18:04:36Z",
+              "commence_ct": "12:04 PM CT",
+              "sort_time": "2026-12-05T18:04:36+00:00",
+              "home_team": "Robert Morris Colonials",
+              "away_team": "Youngstown St Penguins",
+              "home_score": "19",
+              "away_score": "38",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Youngstown St Penguins -17.5",
+                "outcomes": [
+                  {
+                    "name": "Robert Morris Colonials",
+                    "point": 17.5,
+                    "point_label": "+17.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  },
+                  {
+                    "name": "Youngstown St Penguins",
+                    "point": -17.5,
+                    "point_label": "-17.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "00e0f6c67559be80f40a1cffc89bddfe",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "5:30 PM CT",
-              "commence_time": "2026-12-04T23:30:00Z",
-              "commence_ct": "5:30 PM CT",
-              "sort_time": "2026-12-04T23:30:00+00:00",
-              "home_team": "Niagara Purple Eagles",
-              "away_team": "Mt. St. Mary's Mountaineers",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "SE Louisiana Lions",
+              "away_team": "Incarnate Word Cardinals",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Niagara Purple Eagles -2.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "SE Louisiana Lions -6.5",
                 "outcomes": [
                   {
-                    "name": "Mt. St. Mary's Mountaineers",
+                    "name": "Incarnate Word Cardinals",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "SE Louisiana Lions",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "0ea8f4e1ec02add89dd06f66a26f9d7a",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Delaware St Hornets",
+              "away_team": "UMBC Retrievers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UMBC Retrievers -3.5",
+                "outcomes": [
+                  {
+                    "name": "Delaware St Hornets",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "UMBC Retrievers",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "130c882a01e15cd814881b528c23f252",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Lindenwood Lions",
+              "away_team": "Omaha Mavericks",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Omaha Mavericks -1.5",
+                "outcomes": [
+                  {
+                    "name": "Lindenwood Lions",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -122,
+                    "price_label": "-122"
+                  },
+                  {
+                    "name": "Omaha Mavericks",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 101,
+                    "price_label": "+101"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1679a7207b8be5a9d620add9960cd483",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Delaware Blue Hens",
+              "away_team": "Yale Bulldogs",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Yale Bulldogs -2.5",
+                "outcomes": [
+                  {
+                    "name": "Delaware Blue Hens",
                     "point": 2.5,
                     "point_label": "+2.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Yale Bulldogs",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "16e22b573830e7fc00092e840ceec46c",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Morgan St Bears",
+              "away_team": "Mercyhurst Lakers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Mercyhurst Lakers -2.5",
+                "outcomes": [
+                  {
+                    "name": "Mercyhurst Lakers",
+                    "point": -2.5,
+                    "point_label": "-2.5",
                     "price": -117,
                     "price_label": "-117"
                   },
                   {
-                    "name": "Niagara Purple Eagles",
-                    "point": -2.5,
-                    "point_label": "-2.5",
+                    "name": "Morgan St Bears",
+                    "point": 2.5,
+                    "point_label": "+2.5",
                     "price": -103,
                     "price_label": "-103"
                   }
@@ -484,179 +1132,647 @@
               }
             },
             {
-              "id": "1b43b5a4c1db07c2d49bdc90f9b247aa",
+              "id": "2bb5286277366982ef76ec54077c91e7",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Marist Red Foxes",
-              "away_team": "Sacred Heart Pioneers",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Evansville Purple Aces",
+              "away_team": "Western Kentucky Hilltoppers",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Marist Red Foxes -2.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Western Kentucky Hilltoppers -9.5",
                 "outcomes": [
                   {
-                    "name": "Marist Red Foxes",
-                    "point": -2.5,
-                    "point_label": "-2.5",
-                    "price": -110,
-                    "price_label": "-110"
+                    "name": "Evansville Purple Aces",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -105,
+                    "price_label": "-105"
                   },
                   {
-                    "name": "Sacred Heart Pioneers",
-                    "point": 2.5,
-                    "point_label": "+2.5",
-                    "price": -110,
-                    "price_label": "-110"
+                    "name": "Western Kentucky Hilltoppers",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -115,
+                    "price_label": "-115"
                   }
                 ]
               }
             },
             {
-              "id": "40c2f1133504f3197471f5f6b25022bc",
+              "id": "2f209995ee97215bf5a6cda465b115f6",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Fairleigh Dickinson Knights",
-              "away_team": "Lafayette Leopards",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Lehigh Mountain Hawks",
+              "away_team": "Monmouth Hawks",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Lafayette Leopards -1.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Lehigh Mountain Hawks -1.5",
                 "outcomes": [
                   {
-                    "name": "Fairleigh Dickinson Knights",
-                    "point": 1.5,
-                    "point_label": "+1.5",
-                    "price": -120,
-                    "price_label": "-120"
-                  },
-                  {
-                    "name": "Lafayette Leopards",
+                    "name": "Lehigh Mountain Hawks",
                     "point": -1.5,
                     "point_label": "-1.5",
-                    "price": 100,
-                    "price_label": "+100"
+                    "price": 102,
+                    "price_label": "+102"
+                  },
+                  {
+                    "name": "Monmouth Hawks",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -124,
+                    "price_label": "-124"
                   }
                 ]
               }
             },
             {
-              "id": "602ed7870d5f48de2f5a1a8d46b4c6af",
+              "id": "383d2af36799a8f35e744b3e34a1c87c",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Illinois Fighting Illini",
-              "away_team": "UConn Huskies",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "UNC Greensboro Spartans",
+              "away_team": "Furman Paladins",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Illinois Fighting Illini -4.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Furman Paladins -6.5",
                 "outcomes": [
                   {
-                    "name": "Illinois Fighting Illini",
-                    "point": -4.5,
-                    "point_label": "-4.5",
-                    "price": -108,
-                    "price_label": "-108"
+                    "name": "Furman Paladins",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -112,
+                    "price_label": "-112"
                   },
                   {
-                    "name": "UConn Huskies",
+                    "name": "UNC Greensboro Spartans",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "4ed137f45a6cb2e343e980bc2e8e7167",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "UL Monroe Warhawks",
+              "away_team": "Georgia St Panthers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Georgia St Panthers -6.5",
+                "outcomes": [
+                  {
+                    "name": "Georgia St Panthers",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "UL Monroe Warhawks",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "51ff87a8c64dd486e561b8e3ad600677",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Old Dominion Monarchs",
+              "away_team": "Richmond Spiders",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Old Dominion Monarchs -1.5",
+                "outcomes": [
+                  {
+                    "name": "Old Dominion Monarchs",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 106,
+                    "price_label": "+106"
+                  },
+                  {
+                    "name": "Richmond Spiders",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -128,
+                    "price_label": "-128"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "5b4e646b8f9eef60a54f369e7fca3bc3",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Bellarmine Knights",
+              "away_team": "Eastern Illinois Panthers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Bellarmine Knights -9.5",
+                "outcomes": [
+                  {
+                    "name": "Bellarmine Knights",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "Eastern Illinois Panthers",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "6c2257ee73b58ab90dfba8da0ee07dc2",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Morehead St Eagles",
+              "away_team": "Presbyterian Blue Hose",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Presbyterian Blue Hose -4.5",
+                "outcomes": [
+                  {
+                    "name": "Morehead St Eagles",
                     "point": 4.5,
                     "point_label": "+4.5",
-                    "price": -112,
-                    "price_label": "-112"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "64f935c7dacdb74d6f2a1129e7b5310e",
-              "sport_key": "basketball_ncaab",
-              "league": "NCAAB",
-              "league_name": "College Basketball",
-              "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Iona Gaels",
-              "away_team": "Quinnipiac Bobcats",
-              "home_score": "",
-              "away_score": "",
-              "spread": {
-                "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Iona Gaels -3.5",
-                "outcomes": [
-                  {
-                    "name": "Iona Gaels",
-                    "point": -3.5,
-                    "point_label": "-3.5",
-                    "price": -112,
-                    "price_label": "-112"
-                  },
-                  {
-                    "name": "Quinnipiac Bobcats",
-                    "point": 3.5,
-                    "point_label": "+3.5",
-                    "price": -108,
-                    "price_label": "-108"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "7ffdaf144caf6d5958269a1c24a56d02",
-              "sport_key": "basketball_ncaab",
-              "league": "NCAAB",
-              "league_name": "College Basketball",
-              "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Canisius Golden Griffins",
-              "away_team": "Rider Broncs",
-              "home_score": "",
-              "away_score": "",
-              "spread": {
-                "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Canisius Golden Griffins -3.5",
-                "outcomes": [
-                  {
-                    "name": "Canisius Golden Griffins",
-                    "point": -3.5,
-                    "point_label": "-3.5",
                     "price": -102,
                     "price_label": "-102"
                   },
                   {
-                    "name": "Rider Broncs",
-                    "point": 3.5,
-                    "point_label": "+3.5",
+                    "name": "Presbyterian Blue Hose",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -119,
+                    "price_label": "-119"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "8d8ed409a15127a371f18be12c576bf8",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Notre Dame Fighting Irish",
+              "away_team": "TCU Horned Frogs",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "TCU Horned Frogs -1.5",
+                "outcomes": [
+                  {
+                    "name": "Notre Dame Fighting Irish",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -128,
+                    "price_label": "-128"
+                  },
+                  {
+                    "name": "TCU Horned Frogs",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 106,
+                    "price_label": "+106"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "922f2373793fb578917166ba213f4291",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "East Carolina Pirates",
+              "away_team": "Radford Highlanders",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "East Carolina Pirates -2.5",
+                "outcomes": [
+                  {
+                    "name": "East Carolina Pirates",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "Radford Highlanders",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9e294d4afa74cc604a52533f1231791c",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Fort Wayne Mastodons",
+              "away_team": "Cleveland St Vikings",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Fort Wayne Mastodons -4.5",
+                "outcomes": [
+                  {
+                    "name": "Cleveland St Vikings",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "Fort Wayne Mastodons",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9ed87d7095a34d7e56502acf498e7584",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "GW Revolutionaries",
+              "away_team": "LIU Sharks",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "GW Revolutionaries -22.5",
+                "outcomes": [
+                  {
+                    "name": "GW Revolutionaries",
+                    "point": -22.5,
+                    "point_label": "-22.5",
+                    "price": -106,
+                    "price_label": "-106"
+                  },
+                  {
+                    "name": "LIU Sharks",
+                    "point": 22.5,
+                    "point_label": "+22.5",
+                    "price": -114,
+                    "price_label": "-114"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9fcb1a2deb1cc1e53479fdb3b5ef4cee",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Bowling Green Falcons",
+              "away_team": "Western Michigan Broncos",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Bowling Green Falcons -1.5",
+                "outcomes": [
+                  {
+                    "name": "Bowling Green Falcons",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -103,
+                    "price_label": "-103"
+                  },
+                  {
+                    "name": "Western Michigan Broncos",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -117,
+                    "price_label": "-117"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "a23ba8c8aa8cda399eff9360ac7c3687",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Colgate Raiders",
+              "away_team": "Cornell Big Red",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Colgate Raiders -4.5",
+                "outcomes": [
+                  {
+                    "name": "Colgate Raiders",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Cornell Big Red",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "aa0dc0c041a87b9c3f3bf16de52a5db4",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "LSU Tigers",
+              "away_team": "Hofstra Pride",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "LSU Tigers -24.5",
+                "outcomes": [
+                  {
+                    "name": "Hofstra Pride",
+                    "point": 24.5,
+                    "point_label": "+24.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  },
+                  {
+                    "name": "LSU Tigers",
+                    "point": -24.5,
+                    "point_label": "-24.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ab11f64272cb9d5a8ce34679c97d1437",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Bucknell Bison",
+              "away_team": "St. Thomas (MN) Tommies",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "St. Thomas (MN) Tommies -9.5",
+                "outcomes": [
+                  {
+                    "name": "Bucknell Bison",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -106,
+                    "price_label": "-106"
+                  },
+                  {
+                    "name": "St. Thomas (MN) Tommies",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -114,
+                    "price_label": "-114"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bec2967b08eb7beb0c299672d5f0688b",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Campbell Fighting Camels",
+              "away_team": "Norfolk St Spartans",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Campbell Fighting Camels -10.5",
+                "outcomes": [
+                  {
+                    "name": "Campbell Fighting Camels",
+                    "point": -10.5,
+                    "point_label": "-10.5",
+                    "price": -118,
+                    "price_label": "-118"
+                  },
+                  {
+                    "name": "Norfolk St Spartans",
+                    "point": 10.5,
+                    "point_label": "+10.5",
+                    "price": -102,
+                    "price_label": "-102"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "c328211f2e5dc8bf62ec48ca2c125add",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Marquette Golden Eagles",
+              "away_team": "Wisconsin Badgers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Marquette Golden Eagles -6.5",
+                "outcomes": [
+                  {
+                    "name": "Marquette Golden Eagles",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Wisconsin Badgers",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "d2defa38d70d7725fd449be9988c922e",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "North Carolina Central Eagles",
+              "away_team": "South Carolina Upstate Spartans",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "North Carolina Central Eagles -2.5",
+                "outcomes": [
+                  {
+                    "name": "North Carolina Central Eagles",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -103,
+                    "price_label": "-103"
+                  },
+                  {
+                    "name": "South Carolina Upstate Spartans",
+                    "point": 2.5,
+                    "point_label": "+2.5",
                     "price": -118,
                     "price_label": "-118"
                   }
@@ -664,143 +1780,251 @@
               }
             },
             {
-              "id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+              "id": "d2ed28e20d3ccf84d3de96abd181b501",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Duke Blue Devils",
-              "away_team": "Harvard Crimson",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Maryland-Eastern Shore Hawks",
+              "away_team": "North Carolina A&T Aggies",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Duke Blue Devils -31.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "North Carolina A&T Aggies -5.5",
                 "outcomes": [
                   {
-                    "name": "Duke Blue Devils",
-                    "point": -31.5,
-                    "point_label": "-31.5",
-                    "price": -114,
-                    "price_label": "-114"
+                    "name": "Maryland-Eastern Shore Hawks",
+                    "point": 5.5,
+                    "point_label": "+5.5",
+                    "price": -107,
+                    "price_label": "-107"
                   },
                   {
-                    "name": "Harvard Crimson",
-                    "point": 31.5,
-                    "point_label": "+31.5",
-                    "price": -106,
-                    "price_label": "-106"
+                    "name": "North Carolina A&T Aggies",
+                    "point": -5.5,
+                    "point_label": "-5.5",
+                    "price": -113,
+                    "price_label": "-113"
                   }
                 ]
               }
             },
             {
-              "id": "9af19762d8ba8abd4f060915e666b3c8",
+              "id": "e80fe16e4a48552ca41d692f8d26ed4c",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Seton Hall Pirates",
-              "away_team": "Kansas St Wildcats",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "IUPUI Jaguars",
+              "away_team": "Oakland Golden Grizzlies",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Seton Hall Pirates -7.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Oakland Golden Grizzlies -2.5",
                 "outcomes": [
                   {
-                    "name": "Kansas St Wildcats",
-                    "point": 7.5,
-                    "point_label": "+7.5",
-                    "price": -115,
-                    "price_label": "-115"
+                    "name": "IUPUI Jaguars",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -102,
+                    "price_label": "-102"
                   },
                   {
-                    "name": "Seton Hall Pirates",
-                    "point": -7.5,
-                    "point_label": "-7.5",
-                    "price": -106,
-                    "price_label": "-106"
+                    "name": "Oakland Golden Grizzlies",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -118,
+                    "price_label": "-118"
                   }
                 ]
               }
             },
             {
-              "id": "9b55265ef1aab154902b33d2a926ac50",
+              "id": "ecf86402b7d4ff4f0464f30627ba5d0c",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Siena Saints",
-              "away_team": "Merrimack Warriors",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Green Bay Phoenix",
+              "away_team": "Wright St Raiders",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Siena Saints -4.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Wright St Raiders -4.5",
                 "outcomes": [
                   {
-                    "name": "Merrimack Warriors",
+                    "name": "Green Bay Phoenix",
                     "point": 4.5,
                     "point_label": "+4.5",
-                    "price": -111,
-                    "price_label": "-111"
-                  },
-                  {
-                    "name": "Siena Saints",
-                    "point": -4.5,
-                    "point_label": "-4.5",
                     "price": -109,
                     "price_label": "-109"
+                  },
+                  {
+                    "name": "Wright St Raiders",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -111,
+                    "price_label": "-111"
                   }
                 ]
               }
             },
             {
-              "id": "9d36d4750cce93f27b6557a2e1d504e9",
+              "id": "f884475eeded731f66cb182bc7650b9c",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "Fairfield Stags",
-              "away_team": "Manhattan Jaspers",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Chicago St Cougars",
+              "away_team": "Illinois St Redbirds",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Fairfield Stags -8.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Illinois St Redbirds -15.5",
                 "outcomes": [
                   {
-                    "name": "Fairfield Stags",
-                    "point": -8.5,
-                    "point_label": "-8.5",
-                    "price": -105,
-                    "price_label": "-105"
+                    "name": "Chicago St Cougars",
+                    "point": 15.5,
+                    "point_label": "+15.5",
+                    "price": -109,
+                    "price_label": "-109"
                   },
                   {
-                    "name": "Manhattan Jaspers",
-                    "point": 8.5,
-                    "point_label": "+8.5",
+                    "name": "Illinois St Redbirds",
+                    "point": -15.5,
+                    "point_label": "-15.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "f8ca369ced72b833e2901d40329aa2d0",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:00 PM CT",
+              "commence_time": "2026-12-05T19:00:00Z",
+              "commence_ct": "1:00 PM CT",
+              "sort_time": "2026-12-05T19:00:00+00:00",
+              "home_team": "Drexel Dragons",
+              "away_team": "La Salle Explorers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "La Salle Explorers -1.5",
+                "outcomes": [
+                  {
+                    "name": "Drexel Dragons",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -122,
+                    "price_label": "-122"
+                  },
+                  {
+                    "name": "La Salle Explorers",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 101,
+                    "price_label": "+101"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "cf3bb129aa080815b9483f68e384ef76",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:15 PM CT",
+              "commence_time": "2026-12-05T19:15:00Z",
+              "commence_ct": "1:15 PM CT",
+              "sort_time": "2026-12-05T19:15:00+00:00",
+              "home_team": "New Mexico Lobos",
+              "away_team": "New Mexico St Aggies",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "New Mexico Lobos -20.5",
+                "outcomes": [
+                  {
+                    "name": "New Mexico Lobos",
+                    "point": -20.5,
+                    "point_label": "-20.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "New Mexico St Aggies",
+                    "point": 20.5,
+                    "point_label": "+20.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "44044a646b6c0828c4b2d80598f97f0e",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "1:30 PM CT",
+              "commence_time": "2026-12-05T19:30:00Z",
+              "commence_ct": "1:30 PM CT",
+              "sort_time": "2026-12-05T19:30:00+00:00",
+              "home_team": "Fresno St Bulldogs",
+              "away_team": "Southern Jaguars",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Fresno St Bulldogs -12.5",
+                "outcomes": [
+                  {
+                    "name": "Fresno St Bulldogs",
+                    "point": -12.5,
+                    "point_label": "-12.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  },
+                  {
+                    "name": "Southern Jaguars",
+                    "point": 12.5,
+                    "point_label": "+12.5",
                     "price": -116,
                     "price_label": "-116"
                   }
@@ -808,107 +2032,1151 @@
               }
             },
             {
-              "id": "b4169104373ed0ec542ef06fa6d89feb",
+              "id": "4463f3dd6ed411bdd6bd265798c71bb7",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-05T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-05T00:00:00+00:00",
-              "home_team": "High Point Panthers",
-              "away_team": "Wagner Seahawks",
+              "status_label": "1:30 PM CT",
+              "commence_time": "2026-12-05T19:30:00Z",
+              "commence_ct": "1:30 PM CT",
+              "sort_time": "2026-12-05T19:30:00+00:00",
+              "home_team": "Michigan St Spartans",
+              "away_team": "Drake Bulldogs",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "High Point Panthers -26.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Michigan St Spartans -21.5",
                 "outcomes": [
                   {
-                    "name": "High Point Panthers",
-                    "point": -26.5,
-                    "point_label": "-26.5",
-                    "price": -114,
-                    "price_label": "-114"
+                    "name": "Drake Bulldogs",
+                    "point": 21.5,
+                    "point_label": "+21.5",
+                    "price": -105,
+                    "price_label": "-105"
                   },
                   {
-                    "name": "Wagner Seahawks",
-                    "point": 26.5,
-                    "point_label": "+26.5",
-                    "price": -106,
-                    "price_label": "-106"
+                    "name": "Michigan St Spartans",
+                    "point": -21.5,
+                    "point_label": "-21.5",
+                    "price": -115,
+                    "price_label": "-115"
                   }
                 ]
               }
             },
             {
-              "id": "287c466528574545ebc2b79fe5f4fbf3",
+              "id": "2446b1aebafd2acd3f2d77f6a685372d",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "7:00 PM CT",
-              "commence_time": "2026-12-05T01:00:00Z",
-              "commence_ct": "7:00 PM CT",
-              "sort_time": "2026-12-05T01:00:00+00:00",
-              "home_team": "Rice Owls",
-              "away_team": "Sam Houston St Bearkats",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "Utah Utes",
+              "away_team": "Washington Huskies",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Sam Houston St Bearkats -1.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Utah Utes -1.5",
                 "outcomes": [
                   {
-                    "name": "Rice Owls",
-                    "point": 1.5,
-                    "point_label": "+1.5",
-                    "price": -128,
-                    "price_label": "-128"
-                  },
-                  {
-                    "name": "Sam Houston St Bearkats",
+                    "name": "Utah Utes",
                     "point": -1.5,
                     "point_label": "-1.5",
-                    "price": 105,
-                    "price_label": "+105"
+                    "price": -117,
+                    "price_label": "-117"
+                  },
+                  {
+                    "name": "Washington Huskies",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -103,
+                    "price_label": "-103"
                   }
                 ]
               }
             },
             {
-              "id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
+              "id": "33e58e9f20d47ce81a700e1386ce13f9",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
-              "status_label": "7:00 PM CT",
-              "commence_time": "2026-12-05T01:00:00Z",
-              "commence_ct": "7:00 PM CT",
-              "sort_time": "2026-12-05T01:00:00+00:00",
-              "home_team": "North Texas Mean Green",
-              "away_team": "Bradley Braves",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "Pittsburgh Panthers",
+              "away_team": "Tarleton State Texans",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "North Texas Mean Green -8.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Pittsburgh Panthers -21.5",
                 "outcomes": [
                   {
-                    "name": "Bradley Braves",
+                    "name": "Pittsburgh Panthers",
+                    "point": -21.5,
+                    "point_label": "-21.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Tarleton State Texans",
+                    "point": 21.5,
+                    "point_label": "+21.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "58a98f438d123252a52b3677dbe5f3c1",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "Central Michigan Chippewas",
+              "away_team": "Ohio Bobcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Ohio Bobcats -3.5",
+                "outcomes": [
+                  {
+                    "name": "Central Michigan Chippewas",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -117,
+                    "price_label": "-117"
+                  },
+                  {
+                    "name": "Ohio Bobcats",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -103,
+                    "price_label": "-103"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "5fd98adc0ca13650d81729d3eb8882cc",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "Northern Illinois Huskies",
+              "away_team": "Milwaukee Panthers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Northern Illinois Huskies -4.5",
+                "outcomes": [
+                  {
+                    "name": "Milwaukee Panthers",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Northern Illinois Huskies",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "721332f422224b30c84505e76178c549",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "Coastal Carolina Chanticleers",
+              "away_team": "Winthrop Eagles",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Coastal Carolina Chanticleers -3.5",
+                "outcomes": [
+                  {
+                    "name": "Coastal Carolina Chanticleers",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  },
+                  {
+                    "name": "Winthrop Eagles",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "934b96d83f4683aa50d1110d9b00367e",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "Jacksonville Dolphins",
+              "away_team": "Florida Int'l Golden Panthers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Florida Int'l Golden Panthers -4.5",
+                "outcomes": [
+                  {
+                    "name": "Florida Int'l Golden Panthers",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -102,
+                    "price_label": "-102"
+                  },
+                  {
+                    "name": "Jacksonville Dolphins",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -119,
+                    "price_label": "-119"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "964ca9d08bcf2a98f268f185c61405ee",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "2:00 PM CT",
+              "commence_time": "2026-12-05T20:00:00Z",
+              "commence_ct": "2:00 PM CT",
+              "sort_time": "2026-12-05T20:00:00+00:00",
+              "home_team": "South Alabama Jaguars",
+              "away_team": "UTSA Roadrunners",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "South Alabama Jaguars -4.5",
+                "outcomes": [
+                  {
+                    "name": "South Alabama Jaguars",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "UTSA Roadrunners",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "12001c6f8f4cf28a94e874ea0788c682",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "2:15 PM CT",
+              "commence_time": "2026-12-05T20:15:00Z",
+              "commence_ct": "2:15 PM CT",
+              "sort_time": "2026-12-05T20:15:00+00:00",
+              "home_team": "Oklahoma St Cowboys",
+              "away_team": "Saint Mary's Gaels",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Oklahoma St Cowboys -7.5",
+                "outcomes": [
+                  {
+                    "name": "Oklahoma St Cowboys",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -106,
+                    "price_label": "-106"
+                  },
+                  {
+                    "name": "Saint Mary's Gaels",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -114,
+                    "price_label": "-114"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "5d0bb3a98aa102e054b79d5600cee547",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "N Colorado Bears",
+              "away_team": "Eastern Washington Eagles",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Eastern Washington Eagles -1.5",
+                "outcomes": [
+                  {
+                    "name": "Eastern Washington Eagles",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  },
+                  {
+                    "name": "N Colorado Bears",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "5f03e0bcbdf20e499456fca27d12191a",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "SIU-Edwardsville Cougars",
+              "away_team": "Denver Pioneers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "SIU-Edwardsville Cougars -1.5",
+                "outcomes": [
+                  {
+                    "name": "Denver Pioneers",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "SIU-Edwardsville Cougars",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "674659d0d3e3823ce7e1ecbe8b923c19",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Arkansas Razorbacks",
+              "away_team": "Oral Roberts Golden Eagles",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Arkansas Razorbacks -22.5",
+                "outcomes": [
+                  {
+                    "name": "Arkansas Razorbacks",
+                    "point": -22.5,
+                    "point_label": "-22.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "Oral Roberts Golden Eagles",
+                    "point": 22.5,
+                    "point_label": "+22.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9e89b8ce4f2a373fb200cbe10bc76e82",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Mercer Bears",
+              "away_team": "Wofford Terriers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Mercer Bears -4.5",
+                "outcomes": [
+                  {
+                    "name": "Mercer Bears",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Wofford Terriers",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "a26224db1c914e8a3e5712989841ee62",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "BYU Cougars",
+              "away_team": "Northwestern Wildcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "BYU Cougars -14.5",
+                "outcomes": [
+                  {
+                    "name": "BYU Cougars",
+                    "point": -14.5,
+                    "point_label": "-14.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Northwestern Wildcats",
+                    "point": 14.5,
+                    "point_label": "+14.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "b610bf6715667708789dce59204b3ed2",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "UTEP Miners",
+              "away_team": "North Dakota Fighting Hawks",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UTEP Miners -12.5",
+                "outcomes": [
+                  {
+                    "name": "North Dakota Fighting Hawks",
+                    "point": 12.5,
+                    "point_label": "+12.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  },
+                  {
+                    "name": "UTEP Miners",
+                    "point": -12.5,
+                    "point_label": "-12.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "b837971ee6cd0cdbadd28a1cc27e175d",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Oregon Ducks",
+              "away_team": "USC Trojans",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "USC Trojans -5.5",
+                "outcomes": [
+                  {
+                    "name": "Oregon Ducks",
+                    "point": 5.5,
+                    "point_label": "+5.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "USC Trojans",
+                    "point": -5.5,
+                    "point_label": "-5.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bb9ea7822daa3a7d3a9da6ac17ba83bd",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Utah Valley Wolverines",
+              "away_team": "Sacramento St Hornets",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Utah Valley Wolverines -7.5",
+                "outcomes": [
+                  {
+                    "name": "Sacramento St Hornets",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "Utah Valley Wolverines",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "dee3d903611f0595e906ec5a4e04ac29",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Wyoming Cowboys",
+              "away_team": "San Diego Toreros",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Wyoming Cowboys -8.5",
+                "outcomes": [
+                  {
+                    "name": "San Diego Toreros",
+                    "point": 8.5,
+                    "point_label": "+8.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  },
+                  {
+                    "name": "Wyoming Cowboys",
+                    "point": -8.5,
+                    "point_label": "-8.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "e368a501444a8a2d0ab5f7af02a532af",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:00 PM CT",
+              "commence_time": "2026-12-05T21:00:00Z",
+              "commence_ct": "3:00 PM CT",
+              "sort_time": "2026-12-05T21:00:00+00:00",
+              "home_team": "Nicholls St Colonels",
+              "away_team": "Texas A&M-CC Islanders",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Texas A&M-CC Islanders -1.5",
+                "outcomes": [
+                  {
+                    "name": "Nicholls St Colonels",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  },
+                  {
+                    "name": "Texas A&M-CC Islanders",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1ed7d4e1d04fdbad1b400ad0cb60195d",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:30 PM CT",
+              "commence_time": "2026-12-05T21:30:00Z",
+              "commence_ct": "3:30 PM CT",
+              "sort_time": "2026-12-05T21:30:00+00:00",
+              "home_team": "San Diego St Aztecs",
+              "away_team": "UNLV Rebels",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "San Diego St Aztecs -8.5",
+                "outcomes": [
+                  {
+                    "name": "San Diego St Aztecs",
+                    "point": -8.5,
+                    "point_label": "-8.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "UNLV Rebels",
+                    "point": 8.5,
+                    "point_label": "+8.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "98a99550a21cc9765f3456b7b9c0172f",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:30 PM CT",
+              "commence_time": "2026-12-05T21:30:00Z",
+              "commence_ct": "3:30 PM CT",
+              "sort_time": "2026-12-05T21:30:00+00:00",
+              "home_team": "Boston Univ. Terriers",
+              "away_team": "New Hampshire Wildcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Boston Univ. Terriers -8.5",
+                "outcomes": [
+                  {
+                    "name": "Boston Univ. Terriers",
+                    "point": -8.5,
+                    "point_label": "-8.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "New Hampshire Wildcats",
                     "point": 8.5,
                     "point_label": "+8.5",
                     "price": -109,
                     "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9cab8c550295c0791eeac6a755389ac6",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:30 PM CT",
+              "commence_time": "2026-12-05T21:30:00Z",
+              "commence_ct": "3:30 PM CT",
+              "sort_time": "2026-12-05T21:30:00+00:00",
+              "home_team": "West Virginia Mountaineers",
+              "away_team": "Virginia Tech Hokies",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "West Virginia Mountaineers -7.5",
+                "outcomes": [
+                  {
+                    "name": "Virginia Tech Hokies",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -108,
+                    "price_label": "-108"
                   },
                   {
-                    "name": "North Texas Mean Green",
+                    "name": "West Virginia Mountaineers",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "3ac541d01a81e41c8f297ffb2ba06c68",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "3:45 PM CT",
+              "commence_time": "2026-12-05T21:45:00Z",
+              "commence_ct": "3:45 PM CT",
+              "sort_time": "2026-12-05T21:45:00+00:00",
+              "home_team": "Pennsylvania Quakers",
+              "away_team": "Temple Owls",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Temple Owls -2.5",
+                "outcomes": [
+                  {
+                    "name": "Pennsylvania Quakers",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Temple Owls",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "010f55ebf8ab96674c9b9486a7d792bb",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-05T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-05T22:00:00+00:00",
+              "home_team": "McNeese Cowboys",
+              "away_team": "Houston Christian Huskies",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "McNeese Cowboys -9.5",
+                "outcomes": [
+                  {
+                    "name": "Houston Christian Huskies",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "McNeese Cowboys",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "331a62a24fb753fea45d9300976d027f",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-05T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-05T22:00:00+00:00",
+              "home_team": "Miami Hurricanes",
+              "away_team": "Stetson Hatters",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Miami Hurricanes -35.5",
+                "outcomes": [
+                  {
+                    "name": "Miami Hurricanes",
+                    "point": -35.5,
+                    "point_label": "-35.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Stetson Hatters",
+                    "point": 35.5,
+                    "point_label": "+35.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "48712fa5945ec4b9ce8822502dbfc6ba",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-05T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-05T22:00:00+00:00",
+              "home_team": "Buffalo Bulls",
+              "away_team": "Miami (OH) RedHawks",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Miami (OH) RedHawks -6.5",
+                "outcomes": [
+                  {
+                    "name": "Buffalo Bulls",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  },
+                  {
+                    "name": "Miami (OH) RedHawks",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "8625719ea1d034185c0407be47874af8",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-05T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-05T22:00:00+00:00",
+              "home_team": "Portland St Vikings",
+              "away_team": "Idaho Vandals",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Portland St Vikings -6.5",
+                "outcomes": [
+                  {
+                    "name": "Idaho Vandals",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Portland St Vikings",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ad58b3027c6099682c7fccf1f7057672",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-05T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-05T22:00:00+00:00",
+              "home_team": "Tennessee Tech Golden Eagles",
+              "away_team": "Samford Bulldogs",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Tennessee Tech Golden Eagles -8.5",
+                "outcomes": [
+                  {
+                    "name": "Samford Bulldogs",
+                    "point": 8.5,
+                    "point_label": "+8.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Tennessee Tech Golden Eagles",
                     "point": -8.5,
                     "point_label": "-8.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "feea164a9672e0e50627c7552d6dc622",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-05T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-05T22:00:00+00:00",
+              "home_team": "CSU Bakersfield Roadrunners",
+              "away_team": "CSU Northridge Matadors",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "CSU Northridge Matadors -1.5",
+                "outcomes": [
+                  {
+                    "name": "CSU Bakersfield Roadrunners",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "CSU Northridge Matadors",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "d8149d090b5d9887358f2854430cb8c6",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:15 PM CT",
+              "commence_time": "2026-12-05T22:15:00Z",
+              "commence_ct": "4:15 PM CT",
+              "sort_time": "2026-12-05T22:15:00+00:00",
+              "home_team": "Troy Trojans",
+              "away_team": "UAB Blazers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UAB Blazers -2.5",
+                "outcomes": [
+                  {
+                    "name": "Troy Trojans",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  },
+                  {
+                    "name": "UAB Blazers",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "2df42955868513e72e7e7131ebd83880",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:30 PM CT",
+              "commence_time": "2026-12-05T22:30:00Z",
+              "commence_ct": "4:30 PM CT",
+              "sort_time": "2026-12-05T22:30:00+00:00",
+              "home_team": "Houston Cougars",
+              "away_team": "Texas State Bobcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Houston Cougars -23.5",
+                "outcomes": [
+                  {
+                    "name": "Houston Cougars",
+                    "point": -23.5,
+                    "point_label": "-23.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "Texas State Bobcats",
+                    "point": 23.5,
+                    "point_label": "+23.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "6567f69cb88b9cc807ff405c9d8a080a",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:30 PM CT",
+              "commence_time": "2026-12-05T22:30:00Z",
+              "commence_ct": "4:30 PM CT",
+              "sort_time": "2026-12-05T22:30:00+00:00",
+              "home_team": "DePaul Blue Demons",
+              "away_team": "SMU Mustangs",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "DePaul Blue Demons -7.5",
+                "outcomes": [
+                  {
+                    "name": "DePaul Blue Demons",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  },
+                  {
+                    "name": "SMU Mustangs",
+                    "point": 7.5,
+                    "point_label": "+7.5",
                     "price": -111,
                     "price_label": "-111"
                   }
@@ -916,73 +3184,1225 @@
               }
             },
             {
-              "id": "cf0ad309bff130142a1c1e7d336999e2",
+              "id": "869a4e9f56a0a5e6ca5eff66cc214792",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "4:30 PM CT",
+              "commence_time": "2026-12-05T22:30:00Z",
+              "commence_ct": "4:30 PM CT",
+              "sort_time": "2026-12-05T22:30:00+00:00",
+              "home_team": "Austin Peay Governors",
+              "away_team": "Kennesaw St Owls",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Austin Peay Governors -1.5",
+                "outcomes": [
+                  {
+                    "name": "Austin Peay Governors",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Kennesaw St Owls",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "047ce440565d407b8777b2963f747eeb",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "5:00 PM CT",
+              "commence_time": "2026-12-05T23:00:00Z",
+              "commence_ct": "5:00 PM CT",
+              "sort_time": "2026-12-05T23:00:00+00:00",
+              "home_team": "Toledo Rockets",
+              "away_team": "Kent State Golden Flashes",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Toledo Rockets -1.5",
+                "outcomes": [
+                  {
+                    "name": "Kent State Golden Flashes",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Toledo Rockets",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "87a43e2794fa6bac22ee0bb42ca9694c",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "5:00 PM CT",
+              "commence_time": "2026-12-05T23:00:00Z",
+              "commence_ct": "5:00 PM CT",
+              "sort_time": "2026-12-05T23:00:00+00:00",
+              "home_team": "New Orleans Privateers",
+              "away_team": "UT Rio Grande Valley Vaqueros",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UT Rio Grande Valley Vaqueros -3.5",
+                "outcomes": [
+                  {
+                    "name": "New Orleans Privateers",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -106,
+                    "price_label": "-106"
+                  },
+                  {
+                    "name": "UT Rio Grande Valley Vaqueros",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -114,
+                    "price_label": "-114"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "934f8b7ae6495d2479676502925c362b",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "5:00 PM CT",
+              "commence_time": "2026-12-05T23:00:00Z",
+              "commence_ct": "5:00 PM CT",
+              "sort_time": "2026-12-05T23:00:00+00:00",
+              "home_team": "Florida A&M Rattlers",
+              "away_team": "Tennessee St Tigers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Tennessee St Tigers -18.5",
+                "outcomes": [
+                  {
+                    "name": "Florida A&M Rattlers",
+                    "point": 18.5,
+                    "point_label": "+18.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  },
+                  {
+                    "name": "Tennessee St Tigers",
+                    "point": -18.5,
+                    "point_label": "-18.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "e1991b0e68036a8e3658efe9cc1f38ef",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "5:30 PM CT",
+              "commence_time": "2026-12-05T23:30:00Z",
+              "commence_ct": "5:30 PM CT",
+              "sort_time": "2026-12-05T23:30:00+00:00",
+              "home_team": "Utah State Aggies",
+              "away_team": "Montana Grizzlies",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Utah State Aggies -24.5",
+                "outcomes": [
+                  {
+                    "name": "Montana Grizzlies",
+                    "point": 24.5,
+                    "point_label": "+24.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  },
+                  {
+                    "name": "Utah State Aggies",
+                    "point": -24.5,
+                    "point_label": "-24.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "0b37f5c72f01ea93f3ad47c7354515c8",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Boston College Eagles",
+              "away_team": "UMass Lowell River Hawks",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Boston College Eagles -16.5",
+                "outcomes": [
+                  {
+                    "name": "Boston College Eagles",
+                    "point": -16.5,
+                    "point_label": "-16.5",
+                    "price": -114,
+                    "price_label": "-114"
+                  },
+                  {
+                    "name": "UMass Lowell River Hawks",
+                    "point": 16.5,
+                    "point_label": "+16.5",
+                    "price": -106,
+                    "price_label": "-106"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "197add6589b921cfe66fa466525dbfe2",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Abilene Christian Wildcats",
+              "away_team": "South Dakota St Jackrabbits",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Abilene Christian Wildcats -2.5",
+                "outcomes": [
+                  {
+                    "name": "Abilene Christian Wildcats",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "South Dakota St Jackrabbits",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "46486acf0133a53a83185002e2316114",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "UNC Wilmington Seahawks",
+              "away_team": "Valparaiso Beacons",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UNC Wilmington Seahawks -6.5",
+                "outcomes": [
+                  {
+                    "name": "UNC Wilmington Seahawks",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  },
+                  {
+                    "name": "Valparaiso Beacons",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -117,
+                    "price_label": "-117"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "5afccd4f8edce7c495ceb57ee0c9bba5",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Lamar Cardinals",
+              "away_team": "Northwestern St Demons",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Lamar Cardinals -13.5",
+                "outcomes": [
+                  {
+                    "name": "Lamar Cardinals",
+                    "point": -13.5,
+                    "point_label": "-13.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Northwestern St Demons",
+                    "point": 13.5,
+                    "point_label": "+13.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "5b56c85f1841b10a165c0445d0a1f8f4",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Duquesne Dukes",
+              "away_team": "UMKC Kangaroos",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Duquesne Dukes -9.5",
+                "outcomes": [
+                  {
+                    "name": "Duquesne Dukes",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  },
+                  {
+                    "name": "UMKC Kangaroos",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "642621e985622dd4f02ef507ccfc34d3",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Marshall Thundering Herd",
+              "away_team": "Bethune-Cookman Wildcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Marshall Thundering Herd -6.5",
+                "outcomes": [
+                  {
+                    "name": "Bethune-Cookman Wildcats",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "Marshall Thundering Herd",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "798c6eacec7e1fb39d5ecaf270c4a686",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "South Carolina St Bulldogs",
+              "away_team": "Charleston Southern Buccaneers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Charleston Southern Buccaneers -1.5",
+                "outcomes": [
+                  {
+                    "name": "Charleston Southern Buccaneers",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 100,
+                    "price_label": "+100"
+                  },
+                  {
+                    "name": "South Carolina St Bulldogs",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -121,
+                    "price_label": "-121"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "90b424f31cf7a0ba3bfbb7066dd30838",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "CSU Fullerton Titans",
+              "away_team": "Long Beach St 49ers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "CSU Fullerton Titans -8.5",
+                "outcomes": [
+                  {
+                    "name": "CSU Fullerton Titans",
+                    "point": -8.5,
+                    "point_label": "-8.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Long Beach St 49ers",
+                    "point": 8.5,
+                    "point_label": "+8.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "c9934183056108a3cb87fccf6ffcf8ca",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Albany Great Danes",
+              "away_team": "Army Knights",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Albany Great Danes -2.5",
+                "outcomes": [
+                  {
+                    "name": "Albany Great Danes",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  },
+                  {
+                    "name": "Army Knights",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "d2d545ab5df85a9c8626b35bfa2a8a73",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "San Francisco Dons",
+              "away_team": "South Dakota Coyotes",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "San Francisco Dons -8.5",
+                "outcomes": [
+                  {
+                    "name": "San Francisco Dons",
+                    "point": -8.5,
+                    "point_label": "-8.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "South Dakota Coyotes",
+                    "point": 8.5,
+                    "point_label": "+8.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "d8168638a3dd403a92a72adea7937daf",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:00 PM CT",
+              "commence_time": "2026-12-06T00:00:00Z",
+              "commence_ct": "6:00 PM CT",
+              "sort_time": "2026-12-06T00:00:00+00:00",
+              "home_team": "Wichita St Shockers",
+              "away_team": "Boise State Broncos",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Wichita St Shockers -4.5",
+                "outcomes": [
+                  {
+                    "name": "Boise State Broncos",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Wichita St Shockers",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "813e48fc34b87f668e501ea6eb857d71",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "6:30 PM CT",
+              "commence_time": "2026-12-06T00:30:00Z",
+              "commence_ct": "6:30 PM CT",
+              "sort_time": "2026-12-06T00:30:00+00:00",
+              "home_team": "Saint Joseph's Hawks",
+              "away_team": "Villanova Wildcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Villanova Wildcats -9.5",
+                "outcomes": [
+                  {
+                    "name": "Saint Joseph's Hawks",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  },
+                  {
+                    "name": "Villanova Wildcats",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "10ec3ef433439f8fab1ccacb5123cc34",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Stephen F. Austin Lumberjacks",
+              "away_team": "East Texas A&M Lions",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Stephen F. Austin Lumberjacks -12.5",
+                "outcomes": [
+                  {
+                    "name": "East Texas A&M Lions",
+                    "point": 12.5,
+                    "point_label": "+12.5",
+                    "price": -118,
+                    "price_label": "-118"
+                  },
+                  {
+                    "name": "Stephen F. Austin Lumberjacks",
+                    "point": -12.5,
+                    "point_label": "-12.5",
+                    "price": -102,
+                    "price_label": "-102"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "165fec3bc9327aa6905d70f720c1249e",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Cincinnati Bearcats",
+              "away_team": "Xavier Musketeers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Cincinnati Bearcats -3.5",
+                "outcomes": [
+                  {
+                    "name": "Cincinnati Bearcats",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Xavier Musketeers",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "3ee011384dafd8b9b6d86921276dd810",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Iowa State Cyclones",
+              "away_team": "Purdue Boilermakers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Iowa State Cyclones -9.5",
+                "outcomes": [
+                  {
+                    "name": "Iowa State Cyclones",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  },
+                  {
+                    "name": "Purdue Boilermakers",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "489077286b9f15a33141accee7767d69",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Belmont Bruins",
+              "away_team": "Middle Tennessee Blue Raiders",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Belmont Bruins -5.5",
+                "outcomes": [
+                  {
+                    "name": "Belmont Bruins",
+                    "point": -5.5,
+                    "point_label": "-5.5",
+                    "price": -117,
+                    "price_label": "-117"
+                  },
+                  {
+                    "name": "Middle Tennessee Blue Raiders",
+                    "point": 5.5,
+                    "point_label": "+5.5",
+                    "price": -104,
+                    "price_label": "-104"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "744a4fa9ca90a6c5bd668d6b507fef5e",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Pepperdine Waves",
+              "away_team": "Florida Gulf Coast Eagles",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Pepperdine Waves -9.5",
+                "outcomes": [
+                  {
+                    "name": "Florida Gulf Coast Eagles",
+                    "point": 9.5,
+                    "point_label": "+9.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "Pepperdine Waves",
+                    "point": -9.5,
+                    "point_label": "-9.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "9b919e8445a7745a957fee233675b199",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Grand Canyon Antelopes",
+              "away_team": "Santa Clara Broncos",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Grand Canyon Antelopes -7.5",
+                "outcomes": [
+                  {
+                    "name": "Grand Canyon Antelopes",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Santa Clara Broncos",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "e2bcfc72a5e47157804b77b301bd4efe",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-06T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-06T01:00:00+00:00",
+              "home_team": "Northern Arizona Lumberjacks",
+              "away_team": "Montana St Bobcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Montana St Bobcats -6.5",
+                "outcomes": [
+                  {
+                    "name": "Montana St Bobcats",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "Northern Arizona Lumberjacks",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "871eec4d8c013fc00a9d2a577352b7a1",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
               "status_label": "7:30 PM CT",
-              "commence_time": "2026-12-05T01:30:00Z",
+              "commence_time": "2026-12-06T01:30:00Z",
               "commence_ct": "7:30 PM CT",
-              "sort_time": "2026-12-05T01:30:00+00:00",
-              "home_team": "Norfolk St Spartans",
-              "away_team": "Florida A&M Rattlers",
+              "sort_time": "2026-12-06T01:30:00+00:00",
+              "home_team": "Oregon St Beavers",
+              "away_team": "Southern Miss Golden Eagles",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Norfolk St Spartans -7.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Oregon St Beavers -17.5",
                 "outcomes": [
                   {
-                    "name": "Florida A&M Rattlers",
-                    "point": 7.5,
-                    "point_label": "+7.5",
-                    "price": -115,
-                    "price_label": "-115"
-                  },
-                  {
-                    "name": "Norfolk St Spartans",
-                    "point": -7.5,
-                    "point_label": "-7.5",
+                    "name": "Oregon St Beavers",
+                    "point": -17.5,
+                    "point_label": "-17.5",
                     "price": -106,
                     "price_label": "-106"
+                  },
+                  {
+                    "name": "Southern Miss Golden Eagles",
+                    "point": 17.5,
+                    "point_label": "+17.5",
+                    "price": -115,
+                    "price_label": "-115"
                   }
                 ]
               }
             },
             {
-              "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+              "id": "a5eb64327d16ec16ee9440a0bac80ab9",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:30 PM CT",
+              "commence_time": "2026-12-06T01:30:00Z",
+              "commence_ct": "7:30 PM CT",
+              "sort_time": "2026-12-06T01:30:00+00:00",
+              "home_team": "Howard Bison",
+              "away_team": "Hampton Pirates",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Howard Bison -7.5",
+                "outcomes": [
+                  {
+                    "name": "Hampton Pirates",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  },
+                  {
+                    "name": "Howard Bison",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "c493c000ed2cadec2f48cbc7a5cbb0d8",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "7:30 PM CT",
+              "commence_time": "2026-12-06T01:30:00Z",
+              "commence_ct": "7:30 PM CT",
+              "sort_time": "2026-12-06T01:30:00+00:00",
+              "home_team": "Southern Utah Thunderbirds",
+              "away_team": "Weber State Wildcats",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Southern Utah Thunderbirds -3.5",
+                "outcomes": [
+                  {
+                    "name": "Southern Utah Thunderbirds",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  },
+                  {
+                    "name": "Weber State Wildcats",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "4c09ecd973007e30c223e6c4a68a7f85",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "8:00 PM CT",
+              "commence_time": "2026-12-06T02:00:00Z",
+              "commence_ct": "8:00 PM CT",
+              "sort_time": "2026-12-06T02:00:00+00:00",
+              "home_team": "UC Santa Barbara Gauchos",
+              "away_team": "Cal Poly Mustangs",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UC Santa Barbara Gauchos -10.5",
+                "outcomes": [
+                  {
+                    "name": "Cal Poly Mustangs",
+                    "point": 10.5,
+                    "point_label": "+10.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "UC Santa Barbara Gauchos",
+                    "point": -10.5,
+                    "point_label": "-10.5",
+                    "price": -113,
+                    "price_label": "-113"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "a2f86177bb5183149db9e8fdaaac31ed",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "8:00 PM CT",
+              "commence_time": "2026-12-06T02:00:00Z",
+              "commence_ct": "8:00 PM CT",
+              "sort_time": "2026-12-06T02:00:00+00:00",
+              "home_team": "Utah Tech Trailblazers",
+              "away_team": "Idaho State Bengals",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Utah Tech Trailblazers -3.5",
+                "outcomes": [
+                  {
+                    "name": "Idaho State Bengals",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  },
+                  {
+                    "name": "Utah Tech Trailblazers",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -105,
+                    "price_label": "-105"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "bcab0ecf011bec23dc733a76c7619e63",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "8:00 PM CT",
+              "commence_time": "2026-12-06T02:00:00Z",
+              "commence_ct": "8:00 PM CT",
+              "sort_time": "2026-12-06T02:00:00+00:00",
+              "home_team": "UC Riverside Highlanders",
+              "away_team": "Cal Baptist Lancers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UC Riverside Highlanders -7.5",
+                "outcomes": [
+                  {
+                    "name": "Cal Baptist Lancers",
+                    "point": 7.5,
+                    "point_label": "+7.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "UC Riverside Highlanders",
+                    "point": -7.5,
+                    "point_label": "-7.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "c8cb21d477a0d602d6b1e77879aaf3bc",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "8:00 PM CT",
+              "commence_time": "2026-12-06T02:00:00Z",
+              "commence_ct": "8:00 PM CT",
+              "sort_time": "2026-12-06T02:00:00+00:00",
+              "home_team": "San José St Spartans",
+              "away_team": "Seattle Redhawks",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Seattle Redhawks -2.5",
+                "outcomes": [
+                  {
+                    "name": "San José St Spartans",
+                    "point": 2.5,
+                    "point_label": "+2.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "Seattle Redhawks",
+                    "point": -2.5,
+                    "point_label": "-2.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "2241f69f352f0070714092d4dba1a475",
               "sport_key": "basketball_ncaab",
               "league": "NCAAB",
               "league_name": "College Basketball",
               "status_key": "upcoming",
               "status_label": "9:00 PM CT",
-              "commence_time": "2026-12-05T03:00:00Z",
+              "commence_time": "2026-12-06T03:00:00Z",
               "commence_ct": "9:00 PM CT",
-              "sort_time": "2026-12-05T03:00:00+00:00",
-              "home_team": "Loyola Marymount Lions",
-              "away_team": "Hawai'i Rainbow Warriors",
+              "sort_time": "2026-12-06T03:00:00+00:00",
+              "home_team": "Colorado Buffaloes",
+              "away_team": "Colorado St Rams",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:16 PM CT",
-                "summary": "Loyola Marymount Lions -2.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Colorado Buffaloes -4.5",
                 "outcomes": [
                   {
-                    "name": "Hawai'i Rainbow Warriors",
-                    "point": 2.5,
-                    "point_label": "+2.5",
-                    "price": -104,
-                    "price_label": "-104"
+                    "name": "Colorado Buffaloes",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -106,
+                    "price_label": "-106"
                   },
                   {
-                    "name": "Loyola Marymount Lions",
-                    "point": -2.5,
-                    "point_label": "-2.5",
-                    "price": -116,
-                    "price_label": "-116"
+                    "name": "Colorado St Rams",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -115,
+                    "price_label": "-115"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "f11a900f220dbd28bf9828a197cf53b7",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "9:00 PM CT",
+              "commence_time": "2026-12-06T03:00:00Z",
+              "commence_ct": "9:00 PM CT",
+              "sort_time": "2026-12-06T03:00:00+00:00",
+              "home_team": "UC Irvine Anteaters",
+              "away_team": "UC San Diego Tritons",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UC Irvine Anteaters -6.5",
+                "outcomes": [
+                  {
+                    "name": "UC Irvine Anteaters",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "UC San Diego Tritons",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -108,
+                    "price_label": "-108"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "86f27f64af6e6943d671d312735b90ee",
+              "sport_key": "basketball_ncaab",
+              "league": "NCAAB",
+              "league_name": "College Basketball",
+              "status_key": "upcoming",
+              "status_label": "10:30 PM CT",
+              "commence_time": "2026-12-06T04:30:00Z",
+              "commence_ct": "10:30 PM CT",
+              "sort_time": "2026-12-06T04:30:00+00:00",
+              "home_team": "UCLA Bruins",
+              "away_team": "Gonzaga Bulldogs",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "UCLA Bruins -1.5",
+                "outcomes": [
+                  {
+                    "name": "Gonzaga Bulldogs",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  },
+                  {
+                    "name": "UCLA Bruins",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": -113,
+                    "price_label": "-113"
                   }
                 ]
               }
@@ -998,73 +4418,73 @@
           "full_name": "NBA",
           "games": [
             {
-              "id": "9a5909940102f54ed4492ad19236373b",
+              "id": "660e53501179ad96e6e960f9b259529e",
               "sport_key": "basketball_nba",
               "league": "NBA",
               "league_name": "NBA",
               "status_key": "upcoming",
-              "status_label": "6:10 PM CT",
-              "commence_time": "2026-12-05T00:10:00Z",
-              "commence_ct": "6:10 PM CT",
-              "sort_time": "2026-12-05T00:10:00+00:00",
-              "home_team": "Atlanta Hawks",
-              "away_team": "Philadelphia 76ers",
+              "status_label": "6:40 PM CT",
+              "commence_time": "2026-12-06T00:40:00Z",
+              "commence_ct": "6:40 PM CT",
+              "sort_time": "2026-12-06T00:40:00+00:00",
+              "home_team": "Detroit Pistons",
+              "away_team": "Boston Celtics",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "Philadelphia 76ers -1.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Boston Celtics -5.5",
                 "outcomes": [
                   {
-                    "name": "Atlanta Hawks",
-                    "point": 1.5,
-                    "point_label": "+1.5",
-                    "price": -115,
-                    "price_label": "-115"
+                    "name": "Boston Celtics",
+                    "point": -5.5,
+                    "point_label": "-5.5",
+                    "price": -111,
+                    "price_label": "-111"
                   },
                   {
-                    "name": "Philadelphia 76ers",
-                    "point": -1.5,
-                    "point_label": "-1.5",
-                    "price": -105,
-                    "price_label": "-105"
+                    "name": "Detroit Pistons",
+                    "point": 5.5,
+                    "point_label": "+5.5",
+                    "price": -109,
+                    "price_label": "-109"
                   }
                 ]
               }
             },
             {
-              "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+              "id": "c831f17ecf92e2899770e70dd077daad",
               "sport_key": "basketball_nba",
               "league": "NBA",
               "league_name": "NBA",
               "status_key": "upcoming",
-              "status_label": "8:40 PM CT",
-              "commence_time": "2026-12-05T02:40:00Z",
-              "commence_ct": "8:40 PM CT",
-              "sort_time": "2026-12-05T02:40:00+00:00",
-              "home_team": "Dallas Mavericks",
-              "away_team": "San Antonio Spurs",
+              "status_label": "9:10 PM CT",
+              "commence_time": "2026-12-06T03:10:00Z",
+              "commence_ct": "9:10 PM CT",
+              "sort_time": "2026-12-06T03:10:00+00:00",
+              "home_team": "Portland Trail Blazers",
+              "away_team": "Memphis Grizzlies",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "1:17 PM CT",
-                "summary": "San Antonio Spurs -8.5",
+                "last_update_ct": "12:50 PM CT",
+                "summary": "Portland Trail Blazers -4.5",
                 "outcomes": [
                   {
-                    "name": "Dallas Mavericks",
-                    "point": 8.5,
-                    "point_label": "+8.5",
-                    "price": -108,
-                    "price_label": "-108"
+                    "name": "Memphis Grizzlies",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -113,
+                    "price_label": "-113"
                   },
                   {
-                    "name": "San Antonio Spurs",
-                    "point": -8.5,
-                    "point_label": "-8.5",
-                    "price": -112,
-                    "price_label": "-112"
+                    "name": "Portland Trail Blazers",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -107,
+                    "price_label": "-107"
                   }
                 ]
               }
@@ -1076,21 +4496,21 @@
         }
       ],
       "summary": {
-        "games": 25,
-        "live": 0,
+        "games": 120,
+        "live": 19,
         "final": 0,
-        "upcoming": 25,
-        "spreads": 25
+        "upcoming": 101,
+        "spreads": 120
       },
       "quota": {
-        "remaining": "480",
-        "used": "20",
+        "remaining": "473",
+        "used": "27",
         "last_request": "1"
       },
       "badge": null,
       "source": "odds-api",
-      "generated_at": "2026-12-04T19:18:03+00:00"
+      "generated_at": "2026-12-05T18:51:00+00:00"
     }
   },
-  "updated_at": "2026-12-04T19:18:04+00:00"
+  "updated_at": "2026-12-05T18:51:01+00:00"
 }
