@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-21",
-    "sport": "Sports",
-    "question": "What was Sir Donald Bradman's batting average in test matches?",
-    "answer": "99.94"
-  },
-  {
     "date": "2026-09-21",
     "sport": "Sports",
     "question": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Why was The Green Monster at Fenway Park was originally built?",
     "answer": "To prevent viewing games from outside the park."
+  },
+  {
+    "date": "2026-12-06",
+    "sport": "Sports",
+    "question": "How many scoring zones are there on a conventional dart board?",
+    "answer": "82"
   }
 ]
