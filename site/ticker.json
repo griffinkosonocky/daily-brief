@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-11T03:19:24+00:00",
+  "updated_at": "2026-12-11T03:40:49+00:00",
   "headlines": [
+    {
+      "source": "Reuters",
+      "text": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
+      "published_at": "2026-12-11T03:09:55+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Indian shares set to open lower as US rate worries weigh; AI unwind drags Asia",
+      "published_at": "2026-12-11T02:44:34+00:00"
+    },
     {
       "source": "Reuters",
       "text": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
@@ -65,16 +75,6 @@
       "source": "Reuters",
       "text": "Chess-Uzbekistan's Sindarov beats Gukesh to win world title",
       "published_at": "2026-12-10T23:32:30+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US House backs resolution seeking to end Iran war",
-      "published_at": "2026-12-10T23:22:15+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Defense, surveillance bills stall in US House, a blow to Trump's Republicans",
-      "published_at": "2026-12-10T23:08:36+00:00"
     }
   ]
 }
