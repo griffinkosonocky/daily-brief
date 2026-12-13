@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-13T02:08:24+00:00",
+  "updated_at": "2026-12-13T02:46:57+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "published_at": "2026-12-13T02:09:38+00:00"
+    },
     {
       "source": "Reuters",
       "text": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
@@ -70,11 +75,6 @@
       "source": "Reuters",
       "text": "Peruvian Senate votes to end informal mining scheme despite protests",
       "published_at": "2026-12-12T21:15:45+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-      "published_at": "2026-12-12T21:08:28+00:00"
     }
   ]
 }
