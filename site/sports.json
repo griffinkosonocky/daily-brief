@@ -1470,5 +1470,6 @@
   },
   "badge": null,
   "source": "odds-api",
-  "generated_at": "2026-12-15T07:50:03+00:00"
+  "generated_at": "2026-12-15T07:50:03+00:00",
+  "reused_cache": true
 }

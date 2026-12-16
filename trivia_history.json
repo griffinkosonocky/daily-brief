@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-26",
-    "sport": "Sports",
-    "question": "Which male player won the gold medal of table tennis singles in 2016 Olympics Games?",
-    "answer": "Ma Long (China)"
-  },
-  {
     "date": "2026-07-27",
     "sport": "Sports",
     "question": "Which soccer team won the Copa América Centenario 2016?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Which player holds the NHL record of 2,857 points?",
     "answer": "Wayne Gretzky"
+  },
+  {
+    "date": "2026-12-15",
+    "sport": "Sports",
+    "question": "Etihad Stadium is the home stadium for which team?",
+    "answer": "Manchester City"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "edition": 187,
+  "edition": 188,
   "last_successful": {
     "article": {
       "title": "The Shang Dynasty and the Origins of Chinese Writing",
@@ -107,19 +107,19 @@
     },
     "trivia": {
       "sport": "Sports",
-      "difficulty": "medium",
-      "question": "Which country is hosting the 2022 FIFA World Cup?",
-      "answer": "Qatar",
+      "difficulty": "hard",
+      "question": "Etihad Stadium is the home stadium for which team?",
+      "answer": "Manchester City",
       "story": "Pulled from Open Trivia DB's Sports category, with no model-written facts.",
       "options": [
-        "Bolivia",
-        "Qatar",
-        "Vietnam",
-        "Uganda"
+        "Manchester City",
+        "Blackpool",
+        "Manchester United",
+        "Arsenal"
       ],
       "badge": null,
       "source": "opentdb",
-      "generated_at": "2026-12-15T07:50:02+00:00"
+      "generated_at": "2026-12-16T04:48:30+00:00"
     },
     "sports": {
       "title": "Today's Sports Slate",
@@ -1593,8 +1593,9 @@
       },
       "badge": null,
       "source": "odds-api",
-      "generated_at": "2026-12-15T07:50:03+00:00"
+      "generated_at": "2026-12-15T07:50:03+00:00",
+      "reused_cache": true
     }
   },
-  "updated_at": "2026-12-15T07:50:04+00:00"
+  "updated_at": "2026-12-16T04:48:31+00:00"
 }
