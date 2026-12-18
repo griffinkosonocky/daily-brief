@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-27",
-    "sport": "Sports",
-    "question": "Which soccer team won the Copa América Centenario 2016?",
-    "answer": "Chile"
-  },
-  {
     "date": "2026-07-28",
     "sport": "Sports",
     "question": "Which car manufacturer won the 2016 24 Hours of Le Mans?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Etihad Stadium is the home stadium for which team?",
     "answer": "Manchester City"
+  },
+  {
+    "date": "2026-12-18",
+    "sport": "Sports",
+    "question": "Which portuguese island is soccer player Cristiano Ronaldo from?",
+    "answer": "Madeira"
   }
 ]
