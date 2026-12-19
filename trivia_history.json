@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-28",
-    "sport": "Sports",
-    "question": "Which car manufacturer won the 2016 24 Hours of Le Mans?",
-    "answer": "Porsche"
-  },
-  {
     "date": "2026-07-29",
     "sport": "Sports",
     "question": "The Mazda 787B won the 24 Hours of Le Mans in what year?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Which portuguese island is soccer player Cristiano Ronaldo from?",
     "answer": "Madeira"
+  },
+  {
+    "date": "2026-12-19",
+    "sport": "Sports",
+    "question": "What national team won the first UEFA Nations League?",
+    "answer": "Portugal"
   }
 ]
