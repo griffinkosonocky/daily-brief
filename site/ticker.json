@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-19T04:58:15+00:00",
+  "updated_at": "2026-12-19T10:40:37+00:00",
   "headlines": [
+    {
+      "source": "Reuters",
+      "text": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+      "published_at": "2026-12-19T10:05:46+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "published_at": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+      "published_at": "2026-12-19T09:00:32+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "India watchdog proposes social media curbs, not ban, for children",
+      "published_at": "2026-12-19T08:27:52+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Chinese premiere of Dune: Part Three cancelled",
+      "published_at": "2026-12-19T08:04:25+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "published_at": "2026-12-19T07:29:05+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "US says thousands of Somali refugees could be deported",
+      "published_at": "2026-12-19T07:27:23+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Trump presses South Korea on trade gap, troop costs at summit",
+      "published_at": "2026-12-19T05:28:19+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Anthropic expands Claude safeguards on AI research",
+      "published_at": "2026-12-19T05:19:09+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "published_at": "2026-12-19T05:13:33+00:00"
+    },
     {
       "source": "BBC",
       "text": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -8,7 +58,7 @@
     },
     {
       "source": "BBC",
-      "text": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "text": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
       "published_at": "2026-12-19T03:33:24+00:00"
     },
     {
@@ -25,56 +75,6 @@
       "source": "Reuters",
       "text": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
       "published_at": "2026-12-19T02:15:49+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "published_at": "2026-12-19T01:58:10+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "published_at": "2026-12-19T00:33:50+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "published_at": "2026-12-19T00:28:59+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "published_at": "2026-12-19T00:16:22+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "published_at": "2026-12-19T00:12:39+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "A little boy's thank you letter takes this Indian film to Oscars",
-      "published_at": "2026-12-19T00:01:55+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "published_at": "2026-12-18T23:54:54+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "published_at": "2026-12-18T23:47:40+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "PODCAST: Luigi Mangione sentenced, Chef 'Jacky' funeral, 'Dunesday' (Updated)",
-      "published_at": "2026-12-18T23:29:02+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Nvidia board consulted US national security officials before Huang's return",
-      "published_at": "2026-12-18T23:27:40+00:00"
     }
   ]
 }
