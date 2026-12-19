@@ -1,15 +1,35 @@
 {
-  "updated_at": "2026-12-19T19:45:51+00:00",
+  "updated_at": "2026-12-19T22:57:43+00:00",
   "headlines": [
     {
+      "source": "NPR",
+      "text": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "published_at": "2026-12-19T22:31:42+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "published_at": "2026-12-19T21:00:36+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "published_at": "2026-12-19T20:38:17+00:00"
+    },
+    {
       "source": "Reuters",
-      "text": "Insight: Mexican waterways choked with waste from booming tequila industry",
-      "published_at": "2026-12-19T19:36:07+00:00"
+      "text": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "published_at": "2026-12-19T19:47:32+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Mexican waterways choked with waste from booming tequila industry",
+      "published_at": "2026-12-19T19:42:26+00:00"
     },
     {
       "source": "Reuters",
       "text": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-      "published_at": "2026-12-19T19:14:37+00:00"
+      "published_at": "2026-12-19T19:26:20+00:00"
     },
     {
       "source": "BBC",
@@ -23,23 +43,18 @@
     },
     {
       "source": "Reuters",
+      "text": "Costa Rica extradites suspected drug trafficking ringleader to US",
+      "published_at": "2026-12-19T18:51:47+00:00"
+    },
+    {
+      "source": "Reuters",
       "text": "Italian fans celebrate Antonelli's historic F1 title at Imola",
       "published_at": "2026-12-19T18:43:43+00:00"
     },
     {
       "source": "Reuters",
-      "text": "Costa Rica extradites suspected drug trafficking ringleader to US",
-      "published_at": "2026-12-19T18:16:18+00:00"
-    },
-    {
-      "source": "Reuters",
       "text": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
       "published_at": "2026-12-19T18:13:58+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-      "published_at": "2026-12-19T17:36:53+00:00"
     },
     {
       "source": "BBC",
@@ -60,21 +75,6 @@
       "source": "Reuters",
       "text": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
       "published_at": "2026-12-19T16:05:53+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
-      "published_at": "2026-12-19T16:03:15+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "published_at": "2026-12-19T15:59:59+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Nvidia board consulted US national security officials before Huang's return",
-      "published_at": "2026-12-19T15:58:27+00:00"
     }
   ]
 }
