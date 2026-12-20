@@ -1,10 +1,50 @@
 {
-  "updated_at": "2026-12-19T22:57:43+00:00",
+  "updated_at": "2026-12-20T01:50:13+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "published_at": "2026-12-20T01:15:27+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "published_at": "2026-12-20T00:49:44+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "published_at": "2026-12-20T00:38:41+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "published_at": "2026-12-19T23:05:29+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "UK's Prince William takes his Earthshot Prize to Australia in 2027",
+      "published_at": "2026-12-19T23:03:58+00:00"
+    },
     {
       "source": "NPR",
       "text": "'Pack your patience,' DOT says, as storms threaten holiday travel",
       "published_at": "2026-12-19T22:31:42+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "published_at": "2026-12-19T22:28:59+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "published_at": "2026-12-19T22:28:08+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Jordan to execute three men over deadly church attack, state media says",
+      "published_at": "2026-12-19T22:07:41+00:00"
     },
     {
       "source": "NPR",
@@ -13,18 +53,8 @@
     },
     {
       "source": "BBC",
-      "text": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "text": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "published_at": "2026-12-19T20:38:17+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-      "published_at": "2026-12-19T19:47:32+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Mexican waterways choked with waste from booming tequila industry",
-      "published_at": "2026-12-19T19:42:26+00:00"
     },
     {
       "source": "Reuters",
@@ -45,36 +75,6 @@
       "source": "Reuters",
       "text": "Costa Rica extradites suspected drug trafficking ringleader to US",
       "published_at": "2026-12-19T18:51:47+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Italian fans celebrate Antonelli's historic F1 title at Imola",
-      "published_at": "2026-12-19T18:43:43+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-      "published_at": "2026-12-19T18:13:58+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "published_at": "2026-12-19T17:22:40+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "India coal mine disaster prompts review of private mining contract, safety audits",
-      "published_at": "2026-12-19T17:12:43+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "COMMENTARY: Top book picks for finance and politics fans",
-      "published_at": "2026-12-19T16:13:25+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
-      "published_at": "2026-12-19T16:05:53+00:00"
     }
   ]
 }
