@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-07-29",
-    "sport": "Sports",
-    "question": "The Mazda 787B won the 24 Hours of Le Mans in what year?",
-    "answer": "1991"
-  },
-  {
     "date": "2026-08-01",
     "sport": "Sports",
     "question": "The F1 season of 1994 is remembered for what tragic event?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "What national team won the first UEFA Nations League?",
     "answer": "Portugal"
+  },
+  {
+    "date": "2026-12-20",
+    "sport": "Sports",
+    "question": "Which of the following player scored a hat-trick during their Manchester United debut?",
+    "answer": "Wayne Rooney"
   }
 ]
