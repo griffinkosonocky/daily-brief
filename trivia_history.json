@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-08-01",
-    "sport": "Sports",
-    "question": "The F1 season of 1994 is remembered for what tragic event?",
-    "answer": "Death of Ayrton Senna (San Marino)"
-  },
-  {
     "date": "2026-08-03",
     "sport": "Sports",
     "question": "Who was the top scorer of the 2014 FIFA World Cup?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Which of the following player scored a hat-trick during their Manchester United debut?",
     "answer": "Wayne Rooney"
+  },
+  {
+    "date": "2026-12-21",
+    "sport": "Sports",
+    "question": "What year was hockey legend Wayne Gretzky born?",
+    "answer": "1961"
   }
 ]
