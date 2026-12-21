@@ -1,10 +1,60 @@
 {
-  "updated_at": "2026-12-21T19:52:55+00:00",
+  "updated_at": "2026-12-21T22:31:56+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "published_at": "2026-12-21T22:31:20+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "UN Security Council recommends insider for caretaker leader after deadlock",
+      "published_at": "2026-12-21T22:09:43+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+      "published_at": "2026-12-21T22:00:18+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+      "published_at": "2026-12-21T21:36:13+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "2026: The images that stayed with us",
+      "published_at": "2026-12-21T20:36:21+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+      "published_at": "2026-12-21T20:26:06+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "The lawsuits are starting. When could we see more Epstein files?",
+      "published_at": "2026-12-21T20:23:58+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "published_at": "2026-12-21T19:58:49+00:00"
+    },
     {
       "source": "Reuters",
       "text": "Macron suggests new multinational mission in Lebanon after UNIFIL withdrawal",
-      "published_at": "2026-12-21T19:30:03+00:00"
+      "published_at": "2026-12-21T19:57:10+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+      "published_at": "2026-12-21T19:47:29+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Gold slips to near three-week low as rate-hike bets lift yields",
+      "published_at": "2026-12-21T19:18:35+00:00"
     },
     {
       "source": "BBC",
@@ -12,69 +62,19 @@
       "published_at": "2026-12-21T19:12:03+00:00"
     },
     {
+      "source": "BBC",
+      "text": "Two polar bears killed in Iceland after rare sighting in country",
+      "published_at": "2026-12-21T18:58:37+00:00"
+    },
+    {
       "source": "Reuters",
       "text": "Wall Street higher as investors eye AI, inflation risks",
       "published_at": "2026-12-21T18:51:56+00:00"
     },
     {
-      "source": "Reuters",
-      "text": "Oil prices choppy as market assesses Middle East attacks and supply expectations",
-      "published_at": "2026-12-21T18:46:17+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "published_at": "2026-12-21T18:22:33+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "European shares rise buoyed by defence, auto firms",
-      "published_at": "2026-12-21T17:48:48+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
-      "published_at": "2026-12-21T17:37:47+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
-      "published_at": "2026-12-21T17:19:01+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Another record wave of borrowing could shake global markets in 2027",
-      "published_at": "2026-12-21T17:02:49+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Gold slips to near three-week low as rate-hike bets lift yields",
-      "published_at": "2026-12-21T16:59:51+00:00"
-    },
-    {
       "source": "BBC",
-      "text": "Greenland's PM says plan made in case he was seized by US",
-      "published_at": "2026-12-21T16:47:35+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Carney faces climate backlash as he tries to protect Canada's economy",
-      "published_at": "2026-12-21T16:19:52+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "China vows measures against US laws to restrict AI chip exports",
-      "published_at": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Volkswagen faces potential union warning strikes in new year",
-      "published_at": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "published_at": "2026-12-21T15:23:05+00:00"
+      "text": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "published_at": "2026-12-21T18:35:49+00:00"
     }
   ]
 }
