@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-23T15:43:21+00:00",
+  "updated_at": "2026-12-23T17:28:34+00:00",
   "headlines": [
+    {
+      "source": "NPR",
+      "text": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "published_at": "2026-12-23T17:19:49+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "published_at": "2026-12-23T16:56:28+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "published_at": "2026-12-23T16:54:36+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+      "published_at": "2026-12-23T16:42:10+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Irish president refers troop deployment bill to Supreme Court",
+      "published_at": "2026-12-23T16:24:14+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Focus: Europe bets on factory know-how in AI robot race against US, China",
+      "published_at": "2026-12-23T16:13:27+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "published_at": "2026-12-23T16:02:19+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
+      "published_at": "2026-12-23T16:02:14+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+      "published_at": "2026-12-23T15:54:17+00:00"
+    },
     {
       "source": "BBC",
       "text": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -23,58 +68,13 @@
     },
     {
       "source": "Reuters",
+      "text": "Reactions to the death of Hollywood great Clint Eastwood",
+      "published_at": "2026-12-23T15:01:19+00:00"
+    },
+    {
+      "source": "Reuters",
       "text": "2027: The year of unfinished wars?",
       "published_at": "2026-12-23T14:47:44+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Russia's oil and gas revenue seen at six-year low despite price surge",
-      "published_at": "2026-12-23T14:43:12+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Gold drops as US data bolsters case for Fed rate hikes",
-      "published_at": "2026-12-23T14:43:08+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-      "published_at": "2026-12-23T14:08:12+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Hezbollah steps up anti-government protests in Lebanon",
-      "published_at": "2026-12-23T14:04:06+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Meta smart glasses could face Dutch ban over privacy backlash",
-      "published_at": "2026-12-23T14:01:35+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Smart glasses face growing global privacy pushback",
-      "published_at": "2026-12-23T14:00:48+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-      "published_at": "2026-12-23T13:49:38+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "published_at": "2026-12-23T13:37:26+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
-      "published_at": "2026-12-23T13:29:52+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
-      "published_at": "2026-12-23T13:17:47+00:00"
     }
   ]
 }
