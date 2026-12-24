@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-08-04",
-    "sport": "Sports",
-    "question": "What is the highest belt you can get in Taekwondo?",
-    "answer": "Black"
-  },
-  {
     "date": "2026-08-05",
     "sport": "Sports",
     "question": "Who is often called \"the Maestro\" in the men's tennis circuit?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "The F1 season of 1994 is remembered for what tragic event?",
     "answer": "Death of Ayrton Senna (San Marino)"
+  },
+  {
+    "date": "2026-12-24",
+    "sport": "Sports",
+    "question": "Which male player won the gold medal of table tennis singles in 2016 Olympics Games?",
+    "answer": "Ma Long (China)"
   }
 ]
