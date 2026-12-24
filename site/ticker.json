@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-24T17:22:54+00:00",
+  "updated_at": "2026-12-24T17:40:05+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "published_at": "2026-12-24T17:33:06+00:00"
+    },
     {
       "source": "BBC",
       "text": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
@@ -20,6 +25,11 @@
       "source": "BBC",
       "text": "Sale of Meta smart glasses banned in Netherlands",
       "published_at": "2026-12-24T16:40:54+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Quest Global files for up to $1.2 billion India IPO",
+      "published_at": "2026-12-24T16:21:08+00:00"
     },
     {
       "source": "Reuters",
@@ -63,18 +73,8 @@
     },
     {
       "source": "Reuters",
-      "text": "India approves new investment treaty model with shorter local dispute resolution period, source says",
-      "published_at": "2026-12-24T14:42:19+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Dollar eyes best year since 2022, yuan rises on trade truce",
-      "published_at": "2026-12-24T14:41:43+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "published_at": "2026-12-24T14:40:34+00:00"
+      "text": "Cuba on edge as rumors of potential US military action rattle island",
+      "published_at": "2026-12-24T14:47:14+00:00"
     }
   ]
 }
