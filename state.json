@@ -1,5 +1,5 @@
 {
-  "edition": 197,
+  "edition": 198,
   "last_successful": {
     "article": {
       "title": "The Shang Dynasty and the Origins of Chinese Writing",
@@ -107,24 +107,24 @@
     },
     "trivia": {
       "sport": "Sports",
-      "difficulty": "hard",
-      "question": "Which male player won the gold medal of table tennis singles in 2016 Olympics Games?",
-      "answer": "Ma Long (China)",
+      "difficulty": "easy",
+      "question": "Which of these teams has Jaromir Jagr not played for?",
+      "answer": "New York Islanders",
       "story": "Pulled from Open Trivia DB's Sports category, with no model-written facts.",
       "options": [
-        "Vladimir Samsonov (Belarus)",
-        "Jun Mizutani (Japan)",
-        "Ma Long (China)",
-        "Zhang Jike (China)"
+        "Dallas Stars",
+        "Calgary Flames",
+        "New Jersey Devils",
+        "New York Islanders"
       ],
       "badge": null,
       "source": "opentdb",
-      "generated_at": "2026-12-24T17:22:51+00:00"
+      "generated_at": "2026-12-25T17:17:29+00:00"
     },
     "sports": {
       "title": "Today's Sports Slate",
-      "date_key": "2026-12-24",
-      "generated_at_ct": "Dec 24, 2026 at 11:22 AM CT",
+      "date_key": "2026-12-25",
+      "generated_at_ct": "Dec 25, 2026 at 11:17 AM CT",
       "sports": [
         {
           "key": "soccer_fifa_world_cup",
@@ -141,37 +141,109 @@
           "full_name": "NFL",
           "games": [
             {
-              "id": "3f226ec5402c6ec4d84a59be80c2fa67",
+              "id": "2828c07018dfafbe96aba205809cc7ac",
+              "sport_key": "americanfootball_nfl",
+              "league": "NFL",
+              "league_name": "NFL",
+              "status_key": "upcoming",
+              "status_label": "12:00 PM CT",
+              "commence_time": "2026-12-25T18:00:00Z",
+              "commence_ct": "12:00 PM CT",
+              "sort_time": "2026-12-25T18:00:00+00:00",
+              "home_team": "Chicago Bears",
+              "away_team": "Green Bay Packers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Chicago Bears -3.5",
+                "outcomes": [
+                  {
+                    "name": "Chicago Bears",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -103,
+                    "price_label": "-103"
+                  },
+                  {
+                    "name": "Green Bay Packers",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -116,
+                    "price_label": "-116"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "126f27c71e8130ef87de0d137e833d9b",
+              "sport_key": "americanfootball_nfl",
+              "league": "NFL",
+              "league_name": "NFL",
+              "status_key": "upcoming",
+              "status_label": "3:30 PM CT",
+              "commence_time": "2026-12-25T21:30:00Z",
+              "commence_ct": "3:30 PM CT",
+              "sort_time": "2026-12-25T21:30:00+00:00",
+              "home_team": "Denver Broncos",
+              "away_team": "Buffalo Bills",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Buffalo Bills -3",
+                "outcomes": [
+                  {
+                    "name": "Buffalo Bills",
+                    "point": -3.0,
+                    "point_label": "-3",
+                    "price": -112,
+                    "price_label": "-112"
+                  },
+                  {
+                    "name": "Denver Broncos",
+                    "point": 3.0,
+                    "point_label": "+3",
+                    "price": -107,
+                    "price_label": "-107"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
               "sport_key": "americanfootball_nfl",
               "league": "NFL",
               "league_name": "NFL",
               "status_key": "upcoming",
               "status_label": "7:15 PM CT",
-              "commence_time": "2026-12-25T01:15:00Z",
+              "commence_time": "2026-12-26T01:15:00Z",
               "commence_ct": "7:15 PM CT",
-              "sort_time": "2026-12-25T01:15:00+00:00",
-              "home_team": "Philadelphia Eagles",
-              "away_team": "Houston Texans",
+              "sort_time": "2026-12-26T01:15:00+00:00",
+              "home_team": "Seattle Seahawks",
+              "away_team": "Los Angeles Rams",
               "home_score": "",
               "away_score": "",
               "spread": {
                 "book": "DraftKings",
-                "last_update_ct": "11:21 AM CT",
-                "summary": "Houston Texans -6.5",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Seattle Seahawks -3.5",
                 "outcomes": [
                   {
-                    "name": "Houston Texans",
-                    "point": -6.5,
-                    "point_label": "-6.5",
-                    "price": -108,
-                    "price_label": "-108"
+                    "name": "Los Angeles Rams",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -109,
+                    "price_label": "-109"
                   },
                   {
-                    "name": "Philadelphia Eagles",
-                    "point": 6.5,
-                    "point_label": "+6.5",
-                    "price": -111,
-                    "price_label": "-111"
+                    "name": "Seattle Seahawks",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -110,
+                    "price_label": "-110"
                   }
                 ]
               }
@@ -185,81 +257,8 @@
           "key": "americanfootball_ncaaf",
           "label": "CFB",
           "full_name": "College Football",
-          "games": [
-            {
-              "id": "1d8ed3ff037e6fa3ff36d672ef0468ee",
-              "sport_key": "americanfootball_ncaaf",
-              "league": "CFB",
-              "league_name": "College Football",
-              "status_key": "upcoming",
-              "status_label": "1:30 PM CT",
-              "commence_time": "2026-12-24T19:30:00Z",
-              "commence_ct": "1:30 PM CT",
-              "sort_time": "2026-12-24T19:30:00+00:00",
-              "home_team": "Tulane Green Wave",
-              "away_team": "Wyoming Cowboys",
-              "home_score": "",
-              "away_score": "",
-              "spread": {
-                "book": "DraftKings",
-                "last_update_ct": "11:21 AM CT",
-                "summary": "Wyoming Cowboys -1.5",
-                "outcomes": [
-                  {
-                    "name": "Tulane Green Wave",
-                    "point": 1.5,
-                    "point_label": "+1.5",
-                    "price": -118,
-                    "price_label": "-118"
-                  },
-                  {
-                    "name": "Wyoming Cowboys",
-                    "point": -1.5,
-                    "point_label": "-1.5",
-                    "price": -102,
-                    "price_label": "-102"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "6fd97de30fbff4a569670f4fd117c34f",
-              "sport_key": "americanfootball_ncaaf",
-              "league": "CFB",
-              "league_name": "College Football",
-              "status_key": "upcoming",
-              "status_label": "6:00 PM CT",
-              "commence_time": "2026-12-25T00:00:00Z",
-              "commence_ct": "6:00 PM CT",
-              "sort_time": "2026-12-25T00:00:00+00:00",
-              "home_team": "UNLV Rebels",
-              "away_team": "San Diego State Aztecs",
-              "home_score": "",
-              "away_score": "",
-              "spread": {
-                "book": "DraftKings",
-                "last_update_ct": "11:21 AM CT",
-                "summary": "UNLV Rebels -3.5",
-                "outcomes": [
-                  {
-                    "name": "San Diego State Aztecs",
-                    "point": 3.5,
-                    "point_label": "+3.5",
-                    "price": -108,
-                    "price_label": "-108"
-                  },
-                  {
-                    "name": "UNLV Rebels",
-                    "point": -3.5,
-                    "point_label": "-3.5",
-                    "price": -112,
-                    "price_label": "-112"
-                  }
-                ]
-              }
-            }
-          ],
-          "note": "",
+          "games": [],
+          "note": "No games today.",
           "errors": [],
           "active": true
         },
@@ -276,28 +275,209 @@
           "key": "basketball_nba",
           "label": "NBA",
           "full_name": "NBA",
-          "games": [],
-          "note": "No games today.",
+          "games": [
+            {
+              "id": "a6555e8b7252dfb32f1817fc8c59ad83",
+              "sport_key": "basketball_nba",
+              "league": "NBA",
+              "league_name": "NBA",
+              "status_key": "live",
+              "status_label": "Live",
+              "commence_time": "2026-12-25T17:11:00Z",
+              "commence_ct": "11:11 AM CT",
+              "sort_time": "2026-12-25T17:11:00+00:00",
+              "home_team": "New York Knicks",
+              "away_team": "San Antonio Spurs",
+              "home_score": "4",
+              "away_score": "0",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "San Antonio Spurs -3.5",
+                "outcomes": [
+                  {
+                    "name": "New York Knicks",
+                    "point": 3.5,
+                    "point_label": "+3.5",
+                    "price": -121,
+                    "price_label": "-121"
+                  },
+                  {
+                    "name": "San Antonio Spurs",
+                    "point": -3.5,
+                    "point_label": "-3.5",
+                    "price": -107,
+                    "price_label": "-107"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "d60e7fc0690e4dff121a086395e24de4",
+              "sport_key": "basketball_nba",
+              "league": "NBA",
+              "league_name": "NBA",
+              "status_key": "upcoming",
+              "status_label": "1:30 PM CT",
+              "commence_time": "2026-12-25T19:30:00Z",
+              "commence_ct": "1:30 PM CT",
+              "sort_time": "2026-12-25T19:30:00+00:00",
+              "home_team": "Boston Celtics",
+              "away_team": "Miami Heat",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Boston Celtics -6.5",
+                "outcomes": [
+                  {
+                    "name": "Boston Celtics",
+                    "point": -6.5,
+                    "point_label": "-6.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Miami Heat",
+                    "point": 6.5,
+                    "point_label": "+6.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "dfd908bad3a3bfcae9e08bf128273b18",
+              "sport_key": "basketball_nba",
+              "league": "NBA",
+              "league_name": "NBA",
+              "status_key": "upcoming",
+              "status_label": "4:00 PM CT",
+              "commence_time": "2026-12-25T22:00:00Z",
+              "commence_ct": "4:00 PM CT",
+              "sort_time": "2026-12-25T22:00:00+00:00",
+              "home_team": "Los Angeles Lakers",
+              "away_team": "Philadelphia 76ers",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Los Angeles Lakers -1.5",
+                "outcomes": [
+                  {
+                    "name": "Los Angeles Lakers",
+                    "point": -1.5,
+                    "point_label": "-1.5",
+                    "price": 100,
+                    "price_label": "+100"
+                  },
+                  {
+                    "name": "Philadelphia 76ers",
+                    "point": 1.5,
+                    "point_label": "+1.5",
+                    "price": -122,
+                    "price_label": "-122"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+              "sport_key": "basketball_nba",
+              "league": "NBA",
+              "league_name": "NBA",
+              "status_key": "upcoming",
+              "status_label": "7:00 PM CT",
+              "commence_time": "2026-12-26T01:00:00Z",
+              "commence_ct": "7:00 PM CT",
+              "sort_time": "2026-12-26T01:00:00+00:00",
+              "home_team": "Minnesota Timberwolves",
+              "away_team": "Oklahoma City Thunder",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Minnesota Timberwolves -4.5",
+                "outcomes": [
+                  {
+                    "name": "Minnesota Timberwolves",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -111,
+                    "price_label": "-111"
+                  },
+                  {
+                    "name": "Oklahoma City Thunder",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -109,
+                    "price_label": "-109"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "85a2379bc49135f2759709e55af0c4c6",
+              "sport_key": "basketball_nba",
+              "league": "NBA",
+              "league_name": "NBA",
+              "status_key": "upcoming",
+              "status_label": "9:30 PM CT",
+              "commence_time": "2026-12-26T03:30:00Z",
+              "commence_ct": "9:30 PM CT",
+              "sort_time": "2026-12-26T03:30:00+00:00",
+              "home_team": "Golden State Warriors",
+              "away_team": "Denver Nuggets",
+              "home_score": "",
+              "away_score": "",
+              "spread": {
+                "book": "DraftKings",
+                "last_update_ct": "11:17 AM CT",
+                "summary": "Denver Nuggets -4.5",
+                "outcomes": [
+                  {
+                    "name": "Denver Nuggets",
+                    "point": -4.5,
+                    "point_label": "-4.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  },
+                  {
+                    "name": "Golden State Warriors",
+                    "point": 4.5,
+                    "point_label": "+4.5",
+                    "price": -110,
+                    "price_label": "-110"
+                  }
+                ]
+              }
+            }
+          ],
+          "note": "",
           "errors": [],
           "active": true
         }
       ],
       "summary": {
-        "games": 3,
-        "live": 0,
+        "games": 8,
+        "live": 1,
         "final": 0,
-        "upcoming": 3,
-        "spreads": 3
+        "upcoming": 7,
+        "spreads": 8
       },
       "quota": {
-        "remaining": "351",
-        "used": "149",
-        "last_request": "0"
+        "remaining": "345",
+        "used": "155",
+        "last_request": "1"
       },
       "badge": null,
       "source": "odds-api",
-      "generated_at": "2026-12-24T17:22:53+00:00"
+      "generated_at": "2026-12-25T17:17:31+00:00"
     }
   },
-  "updated_at": "2026-12-24T17:22:54+00:00"
+  "updated_at": "2026-12-25T17:17:32+00:00"
 }
