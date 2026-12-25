@@ -1,30 +1,70 @@
 {
-  "updated_at": "2026-12-25T17:39:41+00:00",
+  "updated_at": "2026-12-25T22:45:49+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "published_at": "2026-12-25T22:23:34+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Faith leaders warn AI personhood would harm society",
+      "published_at": "2026-12-25T22:23:20+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+      "published_at": "2026-12-25T21:23:14+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "published_at": "2026-12-25T21:18:05+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "published_at": "2026-12-25T21:15:05+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "published_at": "2026-12-25T20:56:06+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "published_at": "2026-12-25T19:26:38+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+      "published_at": "2026-12-25T19:11:13+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "published_at": "2026-12-25T18:50:32+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Finland says object it shot down was likely to have been a Russian cruise missile",
+      "published_at": "2026-12-25T18:11:14+00:00"
+    },
     {
       "source": "NPR",
       "text": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
       "published_at": "2026-12-25T17:33:44+00:00"
     },
     {
-      "source": "BBC",
-      "text": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "published_at": "2026-12-25T17:30:13+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "published_at": "2026-12-25T17:00:53+00:00"
+      "source": "Reuters",
+      "text": "US military says no major long-range attacks reported during Ukraine ceasefire",
+      "published_at": "2026-12-25T17:15:02+00:00"
     },
     {
       "source": "BBC",
       "text": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
       "published_at": "2026-12-25T16:09:00+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Finland says object it shot down was likely to have been a Russian cruise missile",
-      "published_at": "2026-12-25T16:05:24+00:00"
     },
     {
       "source": "Reuters",
@@ -35,46 +75,6 @@
       "source": "Reuters",
       "text": "King Charles warns AI must not eclipse humanity in Christmas message",
       "published_at": "2026-12-25T15:42:49+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Why are tensions high between the US and Cuba right now?",
-      "published_at": "2026-12-25T14:55:53+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-      "published_at": "2026-12-25T14:31:36+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "EQT-backed AI services firm Straive files for IPO in India",
-      "published_at": "2026-12-25T14:29:35+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-      "published_at": "2026-12-25T14:13:51+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "China warns of global economic chaos over US chip law",
-      "published_at": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Russian government says new equipment at oil plants will boost fuel supply",
-      "published_at": "2026-12-25T13:41:43+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "published_at": "2026-12-25T13:03:48+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "published_at": "2026-12-25T12:30:34+00:00"
     }
   ]
 }
