@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-25T17:17:32+00:00",
+  "updated_at": "2026-12-25T17:39:41+00:00",
   "headlines": [
     {
-      "source": "BBC",
-      "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "published_at": "2026-12-25T17:00:53+00:00"
+      "source": "NPR",
+      "text": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "published_at": "2026-12-25T17:33:44+00:00"
     },
     {
       "source": "BBC",
       "text": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "published_at": "2026-12-25T16:19:14+00:00"
+      "published_at": "2026-12-25T17:30:13+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "published_at": "2026-12-25T17:00:53+00:00"
     },
     {
       "source": "BBC",
@@ -70,11 +75,6 @@
       "source": "Reuters",
       "text": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
       "published_at": "2026-12-25T12:30:34+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "published_at": "2026-12-25T12:21:37+00:00"
     }
   ]
 }
