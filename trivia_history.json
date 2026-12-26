@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-08-05",
-    "sport": "Sports",
-    "question": "Who is often called \"the Maestro\" in the men's tennis circuit?",
-    "answer": "Roger Federer"
-  },
-  {
     "date": "2026-12-17",
     "sport": "Sports",
     "question": "Which team has won the most Stanley Cups in the NHL?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "Which male player won the gold medal of table tennis singles in 2016 Olympics Games?",
     "answer": "Ma Long (China)"
+  },
+  {
+    "date": "2026-12-26",
+    "sport": "Sports",
+    "question": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+    "answer": "4"
   }
 ]

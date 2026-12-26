@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-26T16:16:12+00:00",
+  "updated_at": "2026-12-26T16:32:23+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "published_at": "2026-12-26T16:14:23+00:00"
+    },
     {
       "source": "BBC",
       "text": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -70,11 +75,6 @@
       "source": "NPR",
       "text": "Boko Haram attack kills dozens of Chadian soldiers",
       "published_at": "2026-12-26T11:32:03+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping",
-      "published_at": "2026-12-26T10:37:00+00:00"
     }
   ]
 }
