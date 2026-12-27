@@ -1,15 +1,55 @@
 {
-  "updated_at": "2026-12-27T00:36:41+00:00",
+  "updated_at": "2026-12-27T07:04:10+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "Hezbollah's top military commander killed in Israeli air strike",
+      "published_at": "2026-12-27T06:48:17+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+      "published_at": "2026-12-27T06:14:49+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "published_at": "2026-12-27T05:20:03+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "published_at": "2026-12-27T04:25:20+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+      "published_at": "2026-12-27T02:43:15+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "published_at": "2026-12-27T02:07:06+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "published_at": "2026-12-27T00:42:33+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "published_at": "2026-12-27T00:40:13+00:00"
+    },
     {
       "source": "BBC",
       "text": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
       "published_at": "2026-12-27T00:03:03+00:00"
     },
     {
-      "source": "BBC",
-      "text": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-      "published_at": "2026-12-26T23:50:12+00:00"
+      "source": "Reuters",
+      "text": "Iraq puts security forces on highest alert after militia threat",
+      "published_at": "2026-12-26T23:57:38+00:00"
     },
     {
       "source": "NPR",
@@ -35,46 +75,6 @@
       "source": "BBC",
       "text": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "published_at": "2026-12-26T23:03:13+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-      "published_at": "2026-12-26T22:04:44+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
-      "published_at": "2026-12-26T21:47:31+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "published_at": "2026-12-26T21:38:10+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "OSCE agrees four-year plan for future chairs, Switzerland says",
-      "published_at": "2026-12-26T21:35:43+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-      "published_at": "2026-12-26T21:27:11+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "China's lab-grown diamond boom, fading demand squeeze global industry",
-      "published_at": "2026-12-26T20:49:57+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "published_at": "2026-12-26T20:45:16+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Watch: Landslide captured on CCTV in Indonesia",
-      "published_at": "2026-12-26T20:33:37+00:00"
     }
   ]
 }
