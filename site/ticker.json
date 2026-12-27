@@ -1,15 +1,55 @@
 {
-  "updated_at": "2026-12-27T17:01:37+00:00",
+  "updated_at": "2026-12-27T19:38:58+00:00",
   "headlines": [
+    {
+      "source": "NPR",
+      "text": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "published_at": "2026-12-27T19:07:38+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "published_at": "2026-12-27T19:07:14+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+      "published_at": "2026-12-27T18:37:29+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "published_at": "2026-12-27T18:18:37+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
+      "published_at": "2026-12-27T18:12:49+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Trump seeks to ban remittances from US to Somalia",
+      "published_at": "2026-12-27T17:55:15+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "published_at": "2026-12-27T17:51:10+00:00"
+    },
     {
       "source": "BBC",
       "text": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
       "published_at": "2026-12-27T16:40:24+00:00"
     },
     {
-      "source": "BBC",
-      "text": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "published_at": "2026-12-27T16:28:24+00:00"
+      "source": "Reuters",
+      "text": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "published_at": "2026-12-27T16:27:08+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Vodafone says it was hit by cyberattack before Christmas",
+      "published_at": "2026-12-27T16:15:21+00:00"
     },
     {
       "source": "BBC",
@@ -17,9 +57,9 @@
       "published_at": "2026-12-27T16:09:39+00:00"
     },
     {
-      "source": "BBC",
-      "text": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "published_at": "2026-12-27T16:00:48+00:00"
+      "source": "Reuters",
+      "text": "Haiti omits former president from candidate list for 2027 presidential election",
+      "published_at": "2026-12-27T16:02:58+00:00"
     },
     {
       "source": "BBC",
@@ -27,54 +67,14 @@
       "published_at": "2026-12-27T15:37:15+00:00"
     },
     {
+      "source": "Reuters",
+      "text": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+      "published_at": "2026-12-27T15:35:44+00:00"
+    },
+    {
       "source": "NPR",
       "text": "Israel kills Hezbollah military chief in major attack in Lebanon",
       "published_at": "2026-12-27T14:56:47+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "published_at": "2026-12-27T13:34:38+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "published_at": "2026-12-27T12:01:12+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-      "published_at": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-      "published_at": "2026-12-27T10:01:00+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-      "published_at": "2026-12-27T10:00:00+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "The president is now in charge of picking the head of the Copyright Office",
-      "published_at": "2026-12-27T10:00:00+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Beirut flights to resume after street protests stopped air travel",
-      "published_at": "2026-12-27T09:18:03+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "published_at": "2026-12-27T09:13:58+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "published_at": "2026-12-27T08:33:11+00:00"
     }
   ]
 }
