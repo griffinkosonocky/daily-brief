@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "sport": "Sports",
-    "question": "Which team has won the most Stanley Cups in the NHL?",
-    "answer": "Montreal Canadians"
-  },
-  {
     "date": "2026-12-23",
     "sport": "Sports",
     "question": "Where was the Games of the XXII Olympiad held?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
     "answer": "4"
+  },
+  {
+    "date": "2026-12-28",
+    "sport": "Sports",
+    "question": "What is “The Sport of Kings”?",
+    "answer": "Horse Racing"
   }
 ]
