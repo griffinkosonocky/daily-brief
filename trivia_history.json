@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "sport": "Sports",
-    "question": "Where was the Games of the XXII Olympiad held?",
-    "answer": "Moscow"
-  },
-  {
     "date": "2026-11-11",
     "sport": "Sports",
     "question": "Prior to 2018, which car company is the only Japanese company which won the 24 Hours of Le Mans?",
@@ -538,5 +532,11 @@
     "sport": "Sports",
     "question": "What is “The Sport of Kings”?",
     "answer": "Horse Racing"
+  },
+  {
+    "date": "2026-12-29",
+    "sport": "Sports",
+    "question": "How many soccer players should be on the field at the same time?",
+    "answer": "22"
   }
 ]
