@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-31T17:50:41+00:00",
+  "updated_at": "2026-12-31T17:59:26+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "published_at": "2026-12-31T17:53:40+00:00"
+    },
     {
       "source": "Reuters",
       "text": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
@@ -70,11 +75,6 @@
       "source": "BBC",
       "text": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "published_at": "2026-12-31T14:55:56+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "California's Rose Parade postponed for first time ever over relentless storm",
-      "published_at": "2026-12-31T14:48:18+00:00"
     }
   ]
 }
