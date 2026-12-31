@@ -1,10 +1,45 @@
 {
-  "updated_at": "2026-12-30T23:03:35+00:00",
+  "updated_at": "2026-12-31T01:39:44+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "California's Rose Parade postponed for first time ever over relentless storm",
+      "published_at": "2026-12-31T01:34:18+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "published_at": "2026-12-31T01:16:09+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "New York increases Times Square New Year's Eve security amid overseas conflicts",
+      "published_at": "2026-12-30T23:19:45+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "The 'quiet' Indian films that made a mark in 2026",
+      "published_at": "2026-12-30T23:17:53+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Merz urges Germans in New Year message to have confidence in future",
+      "published_at": "2026-12-30T23:06:18+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "published_at": "2026-12-30T22:47:15+00:00"
+    },
     {
       "source": "NPR",
       "text": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
       "published_at": "2026-12-30T22:44:09+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+      "published_at": "2026-12-30T22:33:13+00:00"
     },
     {
       "source": "Reuters",
@@ -13,8 +48,18 @@
     },
     {
       "source": "Reuters",
-      "text": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-      "published_at": "2026-12-30T21:27:43+00:00"
+      "text": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+      "published_at": "2026-12-30T22:08:45+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "World shares stay down after hawkish Fed minutes, oil drops",
+      "published_at": "2026-12-30T22:04:56+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "'Undiscovered' small cap A10 Networks among market expert's AI picks",
+      "published_at": "2026-12-30T21:36:49+00:00"
     },
     {
       "source": "BBC",
@@ -23,58 +68,13 @@
     },
     {
       "source": "Reuters",
-      "text": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
-      "published_at": "2026-12-30T20:55:49+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-      "published_at": "2026-12-30T20:45:30+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Spain's football federation says it suffered a cyberattack",
-      "published_at": "2026-12-30T20:11:12+00:00"
+      "text": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+      "published_at": "2026-12-30T20:53:31+00:00"
     },
     {
       "source": "Reuters",
       "text": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
       "published_at": "2026-12-30T20:03:46+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Dollar holds gains after Fed meeting minutes",
-      "published_at": "2026-12-30T20:02:24+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Brazil's top court justice denies request to lower ex-President Bolsonaro's sentence",
-      "published_at": "2026-12-30T20:00:17+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "published_at": "2026-12-30T19:59:09+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Watch: On the ground in Cuba after US strikes",
-      "published_at": "2026-12-30T19:59:03+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "California will ring in the New Year with heavy rain and snow",
-      "published_at": "2026-12-30T19:57:31+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-      "published_at": "2026-12-30T19:43:16+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Most of Kyiv without electricity after Russian strikes, officials say",
-      "published_at": "2026-12-30T19:22:19+00:00"
     }
   ]
 }
