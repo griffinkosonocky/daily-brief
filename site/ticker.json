@@ -1,10 +1,65 @@
 {
-  "updated_at": "2027-01-01T18:22:23+00:00",
+  "updated_at": "2027-01-01T22:10:59+00:00",
   "headlines": [
+    {
+      "source": "BBC",
+      "text": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "published_at": "2027-01-01T21:48:47+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "published_at": "2027-01-01T21:17:09+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "published_at": "2027-01-01T20:52:08+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "published_at": "2027-01-01T20:49:00+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Truck explosion in New York City injures eight people",
+      "published_at": "2027-01-01T20:38:39+00:00"
+    },
     {
       "source": "Reuters",
       "text": "Cuba says drones built at bombed military site were strictly for defense",
-      "published_at": "2027-01-01T17:51:08+00:00"
+      "published_at": "2027-01-01T20:16:02+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "published_at": "2027-01-01T20:09:27+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+      "published_at": "2027-01-01T20:04:45+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "published_at": "2027-01-01T19:52:32+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+      "published_at": "2027-01-01T18:20:27+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "published_at": "2027-01-01T18:18:02+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Three Trump-backed projects win panel's approval as allies rush to reshape Washington",
+      "published_at": "2027-01-01T18:15:02+00:00"
     },
     {
       "source": "BBC",
@@ -17,64 +72,9 @@
       "published_at": "2027-01-01T17:24:12+00:00"
     },
     {
-      "source": "Reuters",
-      "text": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "published_at": "2027-01-01T17:13:59+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
-      "published_at": "2027-01-01T16:56:05+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "published_at": "2027-01-01T16:48:01+00:00"
-    },
-    {
       "source": "BBC",
-      "text": "Powerful storm threatens second tornado near Los Angeles",
-      "published_at": "2027-01-01T16:37:30+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "published_at": "2027-01-01T16:22:45+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US strikes stir hopes among Cuban exiles of recovering lost property",
-      "published_at": "2027-01-01T16:12:02+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
-      "published_at": "2027-01-01T16:08:07+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
-      "published_at": "2027-01-01T15:39:31+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "published_at": "2027-01-01T15:21:46+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Pope warns against 'worship of power' in New Year homily",
-      "published_at": "2027-01-01T15:21:27+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "published_at": "2027-01-01T15:05:15+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "published_at": "2027-01-01T15:01:02+00:00"
+      "text": "Inside Havana shipyard targeted by US strikes",
+      "published_at": "2027-01-01T17:12:38+00:00"
     }
   ]
 }
