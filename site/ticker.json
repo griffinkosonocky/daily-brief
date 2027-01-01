@@ -1,15 +1,60 @@
 {
-  "updated_at": "2027-01-01T15:45:32+00:00",
+  "updated_at": "2027-01-01T18:22:23+00:00",
   "headlines": [
     {
+      "source": "Reuters",
+      "text": "Cuba says drones built at bombed military site were strictly for defense",
+      "published_at": "2027-01-01T17:51:08+00:00"
+    },
+    {
       "source": "BBC",
-      "text": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-      "published_at": "2027-01-01T15:39:51+00:00"
+      "text": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "published_at": "2027-01-01T17:37:50+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "published_at": "2027-01-01T17:24:12+00:00"
     },
     {
       "source": "Reuters",
-      "text": "PODCAST: British smoking ban, Canada tariffs and AI hacking",
-      "published_at": "2027-01-01T15:24:30+00:00"
+      "text": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "published_at": "2027-01-01T17:13:59+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+      "published_at": "2027-01-01T16:56:05+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "published_at": "2027-01-01T16:48:01+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Powerful storm threatens second tornado near Los Angeles",
+      "published_at": "2027-01-01T16:37:30+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "published_at": "2027-01-01T16:22:45+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "US strikes stir hopes among Cuban exiles of recovering lost property",
+      "published_at": "2027-01-01T16:12:02+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+      "published_at": "2027-01-01T16:08:07+00:00"
+    },
+    {
+      "source": "Reuters",
+      "text": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+      "published_at": "2027-01-01T15:39:31+00:00"
     },
     {
       "source": "BBC",
@@ -17,64 +62,19 @@
       "published_at": "2027-01-01T15:21:46+00:00"
     },
     {
-      "source": "NPR",
-      "text": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-      "published_at": "2027-01-01T14:44:40+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "As war drags on, what are Russians' hopes and fears for 2027?",
-      "published_at": "2027-01-01T14:39:55+00:00"
-    },
-    {
       "source": "Reuters",
-      "text": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
-      "published_at": "2027-01-01T13:54:27+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
-      "published_at": "2027-01-01T13:38:18+00:00"
+      "text": "Pope warns against 'worship of power' in New Year homily",
+      "published_at": "2027-01-01T15:21:27+00:00"
     },
     {
       "source": "Reuters",
       "text": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "published_at": "2027-01-01T13:13:44+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "published_at": "2027-01-01T13:10:09+00:00"
+      "published_at": "2027-01-01T15:05:15+00:00"
     },
     {
       "source": "Reuters",
-      "text": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-      "published_at": "2027-01-01T13:07:20+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-      "published_at": "2027-01-01T12:23:19+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-      "published_at": "2027-01-01T12:16:53+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "India cuts windfall tax on diesel exports to zero",
-      "published_at": "2027-01-01T12:07:20+00:00"
-    },
-    {
-      "source": "NPR",
-      "text": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "published_at": "2027-01-01T11:50:49+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "In pictures: World rings in new year with spectacular celebrations",
-      "published_at": "2027-01-01T11:47:07+00:00"
+      "text": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "published_at": "2027-01-01T15:01:02+00:00"
     }
   ]
 }
