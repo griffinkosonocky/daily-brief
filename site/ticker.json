@@ -1,25 +1,30 @@
 {
-  "updated_at": "2027-01-01T22:10:59+00:00",
+  "updated_at": "2027-01-02T03:21:53+00:00",
   "headlines": [
+    {
+      "source": "NPR",
+      "text": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "published_at": "2027-01-02T01:13:46+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "The U.S. and Israel have launched new strikes against Iran",
+      "published_at": "2027-01-01T23:48:46+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "published_at": "2027-01-01T23:42:46+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "published_at": "2027-01-01T22:20:53+00:00"
+    },
     {
       "source": "BBC",
       "text": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "published_at": "2027-01-01T21:48:47+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "published_at": "2027-01-01T21:17:09+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "published_at": "2027-01-01T20:52:08+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "published_at": "2027-01-01T20:49:00+00:00"
     },
     {
       "source": "BBC",
@@ -27,39 +32,14 @@
       "published_at": "2027-01-01T20:38:39+00:00"
     },
     {
-      "source": "Reuters",
-      "text": "Cuba says drones built at bombed military site were strictly for defense",
-      "published_at": "2027-01-01T20:16:02+00:00"
-    },
-    {
-      "source": "BBC",
-      "text": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "published_at": "2027-01-01T20:09:27+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-      "published_at": "2027-01-01T20:04:45+00:00"
-    },
-    {
       "source": "BBC",
       "text": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
       "published_at": "2027-01-01T19:52:32+00:00"
     },
     {
-      "source": "Reuters",
-      "text": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
-      "published_at": "2027-01-01T18:20:27+00:00"
-    },
-    {
       "source": "BBC",
       "text": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "published_at": "2027-01-01T18:18:02+00:00"
-    },
-    {
-      "source": "Reuters",
-      "text": "Three Trump-backed projects win panel's approval as allies rush to reshape Washington",
-      "published_at": "2027-01-01T18:15:02+00:00"
     },
     {
       "source": "BBC",
@@ -75,6 +55,26 @@
       "source": "BBC",
       "text": "Inside Havana shipyard targeted by US strikes",
       "published_at": "2027-01-01T17:12:38+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "published_at": "2027-01-01T15:21:46+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+      "published_at": "2027-01-01T14:44:40+00:00"
+    },
+    {
+      "source": "BBC",
+      "text": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "published_at": "2027-01-01T14:39:55+00:00"
+    },
+    {
+      "source": "NPR",
+      "text": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "published_at": "2027-01-01T12:23:19+00:00"
     }
   ]
 }
